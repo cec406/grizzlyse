@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10151c">
-  <title>Caleb Clark | Forward-Deployed Engineer Portfolio</title>
-  <meta name="description" content="Caleb Clark’s forward-deployed engineering portfolio: workplace infrastructure, K3s and GitOps, shop operations software, local AI, Python, and browser-based training.">
+  <title>Caleb E. Clark | Forward-Deployed Engineer — Edge Systems &amp; Applied AI</title>
+  <meta name="description" content="Forward-Deployed Engineer who stands up systems, troubleshoots and repairs them, gets them operational, and trains users in the field.">
   <link rel="canonical" href="https://grizzlyse.com/portfolio/">
   <link rel="icon" href="../assets/grizzly-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/field.css">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Caleb Clark | Forward-Deployed Engineer Portfolio">
-  <meta property="og:description" content="Working demos, deployment runbooks, source code, and tests. Explore workplace infrastructure, disconnected Kubernetes delivery, shop software, local AI, and operator training.">
+  <meta property="og:title" content="Caleb E. Clark | Forward-Deployed Engineer">
+  <meta property="og:description" content="Stand up the system, troubleshoot it, repair it, get it operational, and train operators in the field. Edge AI, tactical infrastructure, K3s recovery, and operational software.">
   <meta property="og:url" content="https://grizzlyse.com/portfolio/">
   <meta property="og:image" content="https://grizzlyse.com/assets/share-caleb-clark.png">
   <meta property="og:image:width" content="1200">
@@ -23,192 +23,243 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="./" aria-current="page"><span class="mark" aria-hidden="true">&gt;_</span><span>Caleb Clark<small>Engineering portfolio</small></span></a>
+      <a class="brand" href="./" aria-current="page"><span class="mark" aria-hidden="true">&gt;_</span><span>Caleb Clark<small>Forward-Deployed Engineer</small></span></a>
       <nav class="site-nav" aria-label="Portfolio navigation">
-        <a href="#work">Selected work</a>
+        <a href="#work">Technical proof</a>
+        <a href="#capabilities">Capabilities</a>
         <a href="../projects/">Project catalog</a>
-        <a href="../lab.html">Engineering Lab</a>
-        <a class="nav-primary" href="#contact">Recruiter contact</a>
+        <a href="https://github.com/cec406">GitHub ↗</a>
+        <a class="nav-primary" href="#contact">Direct contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero">
+    <section class="hero" aria-labelledby="intro-heading">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Engineering portfolio · East Helena, Montana</p>
-          <h1 class="portfolio-title">Caleb Clark <span>Forward-deployed systems engineer</span></h1>
-          <p class="lede">I turn field workflows into software teams can run on the hardware and networks they already have. My work spans shop-floor applications, workplace infrastructure, and deploying workloads where public internet access isn’t an option.</p>
-          <div class="actions">
-            <a class="button" href="#work">Review the work samples</a>
-            <a class="button outline" href="https://github.com/cec406/Projects">Inspect the GitHub evidence ↗</a>
-          </div>
-          <p class="note">Hiring for a customer-facing engineering role? <a href="#contact">Ask for a technical walkthrough.</a></p>
-        </div>
-        <div class="console">
-          <p class="console-title"><span aria-hidden="true">&gt;_</span> Pick a work sample</p>
-          <ul class="manifest">
-            <li><b aria-hidden="true">01</b><div><a href="#grizzworks">Build for operators</a><p>Move a work order on the demo board, then trace it through to invoicing.</p></div></li>
-            <li><b aria-hidden="true">02</b><div><a href="#infrastructure">Integrate at a real site</a><p>Review how I brought workplace applications, storage, and private remote access together.</p></div></li>
-            <li><b aria-hidden="true">03</b><div><a href="#kubernetes">Deploy under constraints</a><p>Inspect how I package a K3s workload for a site without public registry access.</p></div></li>
-            <li><b aria-hidden="true">04</b><div><a href="#range">Train the team</a><p>See how one browser workspace tracks practice across five independent training apps.</p></div></li>
-            <li><b aria-hidden="true">05</b><div><a href="#local-ai">Run AI where the work happens</a><p>Review how I staged GPU inference and task-specific agents for low-bandwidth sites.</p></div></li>
+          <p class="eyebrow">Tactical Edge · Disconnected Systems · Applied AI</p>
+          <h1 class="portfolio-title" id="intro-heading">Caleb Clark <span>Forward-Deployed Engineer</span></h1>
+          <p class="lede"><strong>Drop me into a broken or austere environment and I will stand up the system, troubleshoot it, repair it, get it operational, and train the users to run it in the field.</strong> This portfolio is proof of what I build and operate—from offline GPU-backed AI and tactical field networks to hardened Kubernetes delivery and zero-dependency operational software.</p>
+          <ul class="creds" aria-label="Credentials">
+            <li>U.S. Citizen</li>
+            <li>Active DoD Clearance</li>
+            <li>CompTIA Security+</li>
+            <li>Open to field travel &amp; deployments</li>
           </ul>
+          <div class="actions">
+            <a class="button" href="#work">Inspect the technical proof</a>
+            <a class="button outline" href="#contact">Call or email directly</a>
+          </div>
         </div>
+        <nav class="console" aria-label="Portfolio highlights">
+          <p class="console-title"><span aria-hidden="true">&gt;_</span> Core FDE proof</p>
+          <ul class="manifest">
+            <li><b aria-hidden="true">01</b><div><a href="#local-ai">Portable Offline AI</a><p>Private AI assistants that run right on a Windows laptop—no internet or cloud account required.</p></div></li>
+            <li><b aria-hidden="true">02</b><div><a href="#infrastructure">Field Mapping &amp; Private Network</a><p>Connected live field mapping tools and internal servers over Starlink with secure remote access.</p></div></li>
+            <li><b aria-hidden="true">03</b><div><a href="#superlab">Recovering a Stalled Server Cluster</a><p>Diagnosed a stuck maintenance update, brought 20 stalled apps back online with zero lost data, and shipped a security-hardened offline installer.</p></div></li>
+            <li><b aria-hidden="true">04</b><div><a href="#grizzworks">End-to-End Shop Operations App</a><p>Custom software taking a repair shop from live work orders on a wall screen straight through inventory and invoicing.</p></div></li>
+          </ul>
+        </nav>
       </div>
     </section>
 
-    <section id="work" class="shade">
+    <div class="signals" aria-label="Field capability highlights">
+      <div class="wrap">
+        <dl>
+          <div><dt>Stand it up</dt><dd>Offline AI, mapping servers, Linux/Windows &amp; satellite links on whatever hardware is on site</dd></div>
+          <div><dt>Fix it fast</dt><dd>End-to-end troubleshooting—radios, wiring, networking, servers &amp; stuck software updates</dd></div>
+          <div><dt>Harden it</dt><dd>200+ regulated systems secured, vulnerabilities patched &amp; locked-down remote access</dd></div>
+          <div><dt>Train the team</dt><dd>200+ users and operators trained with plain-language guides to run systems themselves</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <section id="work" class="shade" aria-labelledby="work-heading">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">01 / Selected work</p>
-          <h2>What I built and how to verify it</h2>
-          <p class="lede">Start with a demo, source file, or runbook. Each sample identifies what ran in a workplace, what you can try in a browser, and what is a reference lab.</p>
+          <p class="eyebrow">01 / Technical proof</p>
+          <h2 id="work-heading">Stand it up. Fix it when it breaks. Hand it over running.</h2>
         </div>
         <div class="proof">
+          <article class="card" id="local-ai">
+            <div>
+              <p class="eyebrow">Applied AI · Portable laptop setup</p>
+              <h3>Private, offline AI packaged to travel with the team</h3>
+              <ul class="tags" aria-label="Technologies"><li>Arch WSL</li><li>Ollama</li><li>GPU Inference</li><li>Open WebUI</li><li>Tailscale</li></ul>
+            </div>
+            <div>
+              <p><strong>The problem:</strong> Field teams need AI that knows their own manuals and procedures even when internet access or cloud tools aren’t allowed or available. I built a private AI environment that runs directly on a laptop’s graphics card inside Windows (using Linux under the hood), paired with a simple browser chat interface.</p>
+              <p><strong>Built to hand off, not rebuild:</strong> I packaged the AI engine, models (sized to fit the laptop’s graphics memory, up to 24B parameters), and job-specific assistants into a single transferable file. Instead of setting everything up from scratch on site, you copy the file, verify it, and run it on another compatible Windows machine. When a network is available, remote users can also securely reach the on-site AI machine over a private VPN.</p>
+              <p><strong>Scope note:</strong> The public repository is a clean reference guide and test setup—not the original workplace image or private tools.</p>
+              <ul class="evidence-links" aria-label="Local AI evidence"><li><a href="https://github.com/cec406/Projects/blob/main/local-ai-deployment/wsl-portability.md">Read the portability guide ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/local-ai-deployment">See the reference setup &amp; checks ↗</a></li></ul>
+            </div>
+          </article>
+
+          <article class="card" id="infrastructure">
+            <div>
+              <p class="eyebrow">Systems integration · Live workplace deployment</p>
+              <h3>Field mapping and private remote access on site</h3>
+              <ul class="tags" aria-label="Technologies"><li>Ubuntu Server</li><li>TAK (ATAK / WinTAK)</li><li>Docker</li><li>Tailscale</li><li>Starlink &amp; Cisco</li></ul>
+            </div>
+            <div>
+              <p><strong>What I built:</strong> Set up an on-site Linux server running TAK—a real-time mapping and situational awareness platform for phones and laptops—alongside internal team tools. Tied it directly into the site’s existing Starlink internet, Cisco router, firewall, and shared network storage.</p>
+              <p><strong>Security decision:</strong> Rather than exposing internal tools to the open internet, I set up private, named VPN access with Tailscale so authorized devices could connect cleanly from anywhere. The public write-up explains the architecture and daily health checks without exposing live workplace settings.</p>
+              <ul class="evidence-links" aria-label="Infrastructure evidence"><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/architecture.md">Read the architecture write-up ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/operations.md">Review the operations checks ↗</a></li></ul>
+            </div>
+          </article>
+
+          <article class="card" id="superlab">
+            <div>
+              <p class="eyebrow">Incident recovery &amp; offline packaging · Private lab</p>
+              <h3>Rescuing a stalled server cluster and shipping a hardened offline package</h3>
+              <ul class="tags" aria-label="Technologies"><li>Kubernetes (K3s)</li><li>Zarf</li><li>Prometheus</li><li>Trivy</li><li>SBOM</li></ul>
+            </div>
+            <div>
+              <p><strong>Troubleshoot &amp; repair:</strong> An automated maintenance update locked up my single-node Kubernetes server, leaving 20 apps stuck waiting to start. Because I had built an independent status dashboard outside the cluster, I could still see what was happening, tracked the lockup to a safety rule blocking maintenance with nowhere else to move the apps, paused the stuck update, and brought everything back online. All six data volumes stayed intact and all four service checks returned healthy.</p>
+              <p><strong>Harden &amp; package:</strong> Rebuilt the dashboard image to eliminate 59 high-severity security findings (down to zero high or critical), generated a full software bill of materials, verified 29 automated tests, and bundled it into a ~20 MB offline installer package that deployed cleanly without pulling from the internet. Tested on an initialized lab rather than a brand-new disconnected server.</p>
+              <ul class="evidence-links" aria-label="Cluster recovery evidence"><li><a href="../projects/superlab/">Read the incident timeline and verification notes</a></li></ul>
+            </div>
+          </article>
+
           <article class="card" id="grizzworks">
             <div>
-              <p class="eyebrow">Operational software · Browser demo + self-hosted app</p>
-              <h3>GrizzWorks shop operations</h3>
-              <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Node.js</li><li>Server-Sent Events</li><li>Docker</li></ul>
+              <p class="eyebrow">Custom operations software · Live browser demo + self-hosted app</p>
+              <h3>GrizzWorks: From shop floor work orders to final invoice</h3>
+              <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Node.js</li><li>Live Updates</li><li>Docker</li></ul>
               <img class="preview" src="../assets/grizzworks-demo.webp" width="1228" height="614" loading="lazy" alt="GrizzWorks board with sample work orders across four statuses.">
             </div>
             <div>
-              <p><strong>The workflow:</strong> The crew moves work through a board and sees status on a wall display. The office follows jobs through quotes, inventory, and invoices without treating each step as a separate tracker.</p>
-              <p><strong>The design:</strong> The browser demo and locally hosted app share business rules. The demo uses fictional records; the server handles shared state and pushes changes to connected screens. Posting updates receivables, the journal, and linked inventory. Corrections append reversing entries rather than silently editing posted history.</p>
-              <ul class="evidence-links" aria-label="GrizzWorks evidence"><li><a href="../dashboard/?demo=1#/workorders">Try the work-order board ↗</a></li><li><a href="../dashboard/display.html">Open the wall display ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/grizzworks-engine">Read the engine and tests ↗</a></li><li><a href="https://github.com/cec406/applications/tree/main/dashboard">Review the local deployment ↗</a></li></ul>
-            </div>
-          </article>
-          <article class="card" id="migration">
-            <div>
-              <p class="eyebrow">Customer implementation · Verified lab rehearsal</p>
-              <h3>GrizzWorks data migration</h3>
-              <ul class="tags" aria-label="Technologies"><li>Python</li><li>CSV validation</li><li>GrizzWorks REST API</li><li>Reconciliation</li></ul>
-            </div>
-            <div>
-              <p><strong>The cutover decision:</strong> I built a dry-run importer that blocks ambiguous dates, unresolved customer or job mappings, and duplicate IDs. Apply requires approval of the exact inputs and writes a new backup rather than editing the original.</p>
-              <p><strong>What I verified:</strong> In a disposable GrizzWorks server, the corrected fixture imported four work orders totaling 7.50 estimated hours, preserved the original row, and survived a server restart. A replay proposed zero new orders. This was synthetic data, not a customer migration.</p>
-              <ul class="evidence-links" aria-label="Data migration evidence"><li><a href="https://github.com/cec406/Projects/blob/main/grizzworks-migration/reports/blocked.json">Review rejected rows ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/grizzworks-migration/reports/lab-result.json">Read the recorded restore result ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/grizzworks-migration">Try the CLI and read the cutover plan ↗</a></li></ul>
-            </div>
-          </article>
-          <article class="card" id="infrastructure">
-            <div>
-              <p class="eyebrow">Systems integration · Workplace deployment</p>
-              <h3>Private field services and VPN access</h3>
-              <ul class="tags" aria-label="Technologies"><li>Ubuntu Server</li><li>Docker Compose</li><li>Dockge</li><li>Tailscale / MagicDNS</li><li>TAK</li></ul>
-            </div>
-            <div>
-              <p><strong>The integration:</strong> I built an Ubuntu Server environment that ran TAK for ATAK and WinTAK alongside internal tools. I used Compose to start Dockge and managed the other services through it, working with Starlink connectivity, a Cisco router, firewall services, and NAS storage.</p>
-              <p><strong>The access decision:</strong> Tailscale and MagicDNS provided private, named access to resources. I also use Tailscale in my separate Proxmox lab. The public workplace write-up is a capability map, not an export of the live configuration.</p>
-              <ul class="evidence-links" aria-label="Infrastructure evidence"><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/architecture.md">Read the workplace architecture ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/operations.md">Review sample operations checks ↗</a></li><li><a href="../lab.html#hardware">Tour the independent lab ↗</a></li></ul>
-            </div>
-          </article>
-          <article class="card" id="kubernetes">
-            <div>
-              <p class="eyebrow">Edge delivery · Kubernetes reference lab</p>
-              <h3>K3s delivery for disconnected sites</h3>
-              <ul class="tags" aria-label="Technologies"><li>Kubernetes / K3s</li><li>Zarf</li><li>Flux CD</li><li>Kustomize</li><li>NetworkPolicy</li></ul>
-            </div>
-            <div>
-              <p><strong>The constraint:</strong> The destination can’t pull images from a public registry. I wrote a sample Zarf package that bundles a web workload and its image, plus a runbook that checks rollout readiness and which registry the pod uses.</p>
-              <p><strong>What ran:</strong> I deployed the sample workload in a disconnected K3s lab. The repository documents the validation checks; it doesn’t include a transcript of that run. The Flux platform is a separate reference: it shows persistent services and network policy, but still needs mirrors for fully offline use.</p>
-              <ul class="evidence-links" aria-label="Kubernetes evidence"><li><a href="https://github.com/cec406/Projects/blob/main/k3s-airgap-gitops-platform/validation.md">Read the validation notes ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/k3s-airgap-gitops-platform/zarf-packages/airgap-web/zarf.yaml">Inspect the Zarf package ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/k3s-airgap-gitops-platform/clusters/edge-node">Review the Flux manifests ↗</a></li></ul>
-            </div>
-          </article>
-          <article class="card" id="edge-readiness">
-            <div>
-              <p class="eyebrow">Release verification · Runnable Python sample</p>
-              <h3>Edge Deployment Readiness Kit</h3>
-              <ul class="tags" aria-label="Technologies"><li>Python</li><li>SHA-256</li><li>HTTP smoke test</li><li>JSON report</li></ul>
-            </div>
-            <div>
-              <p><strong>The handoff decision:</strong> A field site can’t download a replacement package on demand. I built a CLI that checks the target architecture and verifies every staged file against an approved release manifest before an operator proceeds.</p>
-              <p><strong>What you can verify:</strong> Both sample files are present in the broken release, but one is the wrong revision. The CLI blocks it and tells the operator to restage the file. The corrected fixture passes staging; a separate optional HTTP check never implies that a cluster was deployed. The published reports use synthetic files, not a live K3s run.</p>
-              <ul class="evidence-links" aria-label="Edge readiness evidence"><li><a href="https://github.com/cec406/Projects/blob/main/edge-readiness/reports/blocked.json">See the blocked report ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/edge-readiness/reports/staged.json">Compare the passing report ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/edge-readiness">Run the tool and tests ↗</a></li></ul>
-            </div>
-          </article>
-          <article class="card" id="range">
-            <div>
-              <p class="eyebrow">Training and handoff · Live simulation</p>
-              <h3>Grizzly Range</h3>
-              <ul class="tags" aria-label="Technical details"><li>JavaScript</li><li>5 training apps</li><li>12 graded work orders</li><li>Local progress</li></ul>
-            </div>
-            <div>
-              <p><strong>The workflow:</strong> A learner opens a browser desktop, picks a work order, launches a training app, and checks their work against acceptance criteria. Exercises cover Git, command-line fundamentals, security awareness, and incident investigation using synthetic scenarios.</p>
-              <p><strong>The design:</strong> A shared registry reads progress from each app’s existing browser save format. The work-order board stores its own completions without changing app saves when it validates them. The five apps still work on their own.</p>
-              <ul class="evidence-links" aria-label="Range evidence"><li><a href="../range/">Open the operator desktop ↗</a></li><li><a href="../range/machine.html?m=gitcicd">Try the GitCI/CD simulator ↗</a></li><li><a href="https://github.com/cec406/grizzlyse/tree/main/range">Review the shell and progress adapters ↗</a></li></ul>
+              <p><strong>End-to-end ownership:</strong> Built a complete shop-management app so technicians move jobs across a status board and live wall display while the office tracks quotes, parts inventory, and customer billing in one place—no double entry across spreadsheets. The same core engine powers both the public browser demo and the self-hosted office server.</p>
+              <p><strong>Built so the books stay honest:</strong> Finalizing an invoice automatically updates balances, accounting records, and parts on hand. Mistakes are fixed with an audit-safe reversal entry rather than silently editing past records. Automated tests verify the accounting math and end-to-end browser workflows.</p>
+              <ul class="evidence-links" aria-label="GrizzWorks evidence"><li><a href="../dashboard/?demo=1#/workorders">Try the live demo board</a></li><li><a href="https://github.com/cec406/Projects/tree/main/grizzworks-engine">Read the engine and tests ↗</a></li><li><a href="https://github.com/cec406/applications/tree/main/dashboard">Review server &amp; setup docs ↗</a></li></ul>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="more" aria-labelledby="more-heading">
+    <section id="capabilities" aria-labelledby="capabilities-heading">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">02 / More work samples</p>
-          <h2 id="more-heading">From local AI to offline apps</h2>
-          <p class="lede">Other examples of how I handle deployment constraints, automate small workflows, and make a system easier to learn.</p>
+          <p class="eyebrow">02 / Field capabilities</p>
+          <h2 id="capabilities-heading">What I bring when the system has to work</h2>
+          <p class="lede">Most engineers know either the software or the hardware. I work across the whole chain—from cabling, radios, and satellite links up to servers, offline AI, and the person sitting at the screen.</p>
         </div>
         <div class="grid project-grid">
-          <article class="card" id="local-ai">
-            <p class="eyebrow">Local AI · Hands-on build + public reference</p>
-            <h3>Portable GPU inference</h3>
-            <p>I bundled Ollama, models, and task-specific agents into a portable Arch WSL environment. I selected models up to 24B parameters based on available GPU memory and used Tailscale to reach on-site inference remotely. The public sample separates local inference from opt-in cloud use.</p>
-            <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/blob/main/local-ai-deployment/wsl-portability.md">Read the portability runbook ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/local-ai-deployment">Inspect the synthetic container lab ↗</a></li></ul>
+          <article class="card">
+            <p class="eyebrow">01 · Stand up &amp; integrate</p>
+            <h3>Turn raw hardware into a working system</h3>
+            <p>Set up Linux and Windows servers, virtual machines, containerized apps, field mapping services, and offline AI on whatever hardware is available—including over satellite or limited-bandwidth links.</p>
           </article>
-          <article class="card" id="python">
-            <p class="eyebrow">Python · Automation, desktop apps, and games</p>
-            <h3>Python from scripts to interfaces</h3>
-            <p>A Python/SQLite reference shows how fixed event IDs prevent duplicate postings and preserve balanced ledger entries. Smaller projects include a Tkinter note taker, a Pygame arcade game, and defensive security utilities such as a local password-strength checker.</p>
-            <ul class="evidence-links"><li><a href="../projects/#python">Browse Python projects ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/shop-operations">Review the runnable SQLite reference ↗</a></li></ul>
+          <article class="card">
+            <p class="eyebrow">02 · Troubleshoot &amp; repair</p>
+            <h3>Find the break anywhere in the stack</h3>
+            <p>Track down failures whether they’re in electronics, vehicle radio installs, network routing, stalled server updates, or messy data imports—and get the system running again without waiting on a help desk.</p>
           </article>
-          <article class="card" id="aft-forge">
-            <p class="eyebrow">Product delivery · Live offline app</p>
-            <h3>AFT Forge</h3>
-            <p>An installable React/TypeScript fitness planner with local profiles, training logs, and backup export instead of an account. The GitHub Pages build checks that the packaged app includes its manifest, service worker, and icons.</p>
-            <ul class="evidence-links"><li><a href="../aft-forge/">Open the planner ↗</a></li><li><a href="https://github.com/cec406/grizzlyse/blob/main/.github/workflows/deploy.yml">Read the Pages workflow ↗</a></li></ul>
+          <article class="card">
+            <p class="eyebrow">03 · Harden &amp; verify</p>
+            <h3>Deliver secure, repeatable rollouts</h3>
+            <p>Automate machine setup and patching, meet strict government security standards, scan and strip out software vulnerabilities, and verify every package before it goes live.</p>
           </article>
-          <article class="card" id="delivery">
-            <p class="eyebrow">Delivery · Playbook and reference pipeline</p>
-            <h3>Repeatable releases and operator handoff</h3>
-            <p>A versioned container reference illustrates an image build, a vulnerability scan, and a smoke test. My deployment playbook shows how I’d set go-live criteria, verify a workflow from an operator’s device, and document who owns recovery.</p>
-            <ul class="evidence-links"><li><a href="../solutions.html">Read the deployment playbook ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/container-delivery">Inspect the container delivery reference ↗</a></li></ul>
-          </article>
-          <article class="card" id="field-relay">
-            <p class="eyebrow">Offline-first telemetry · Synthetic prototype</p>
-            <h3>Field Relay</h3>
-            <p>Simulated vehicle, robot, and sensor nodes use three durable queues to send telemetry to a Tailscale-private hub. A loopback rehearsal stops the hub, reopens the queues, and retries; matching event IDs and contents are acknowledged without a second stored record.</p>
-            <p>Generic JSON capture is included, but no real device, radio, or SATCOM adapter. Verified with 55 Python tests and 8 UI fixtures. Source publication is pending.</p>
-            <ul class="evidence-links"><li><a href="../projects/#field-relay">See the catalog entry</a></li><li><a href="https://github.com/cec406">GitHub profile ↗</a></li></ul>
-          </article>
-          <article class="card" id="superlab">
-            <p class="eyebrow">K3s · Private lab</p>
-            <h3>Recovering a Stalled Kubernetes Cluster</h3>
-            <p>I built a service-health dashboard and documented how I restored scheduling after a blocked maintenance drain.</p>
-            <ul class="evidence-links"><li><a href="../projects/superlab/">Read project notes</a></li></ul>
+          <article class="card">
+            <p class="eyebrow">04 · Train &amp; hand off</p>
+            <h3>Leave operators confident in the field</h3>
+            <p>Trained <strong>200+ users and operators</strong> on supported systems, built hands-on training apps, and wrote plain-language guides so teams can run, update, and recover their own gear after handoff.</p>
           </article>
         </div>
-        <div class="actions"><a class="button" href="../projects/">Browse the full project catalog</a><a class="button outline" href="../lab.html">Explore the Engineering Lab</a></div>
       </div>
     </section>
 
-    <section id="contact" class="shade">
+    <section id="more" class="shade" aria-labelledby="more-heading">
       <div class="wrap">
-        <p class="eyebrow">03 / Recruiting</p>
-        <h2>What does your team need to get live?</h2>
-        <p class="lede">I’m interested in forward-deployed engineering, implementation engineering, and systems integration roles where I can work directly with customers and own a system through rollout and handoff. In a technical walkthrough, I can take you through an operator workflow, the code behind it, or how I’d verify a release on site.</p>
-        <div class="actions"><a class="button" href="mailto:info@grizzlyse.com?subject=Recruiting%20inquiry%20for%20Caleb%20Clark">Email Caleb about a role</a><a class="button outline" href="https://www.linkedin.com/in/caleb-clark-4a638b28b/">LinkedIn ↗</a><a class="button outline" href="https://github.com/cec406">GitHub profile ↗</a></div>
-        <p class="note">Direct email: info@grizzlyse.com</p>
+        <div class="section-head">
+          <p class="eyebrow">03 / More builds, telemetry &amp; training tools</p>
+          <h2 id="more-heading">Built for spotty connections, safe data moves, and training</h2>
+        </div>
+        <div class="grid project-grid portfolio-grid">
+          <article class="card" id="field-relay">
+            <p class="eyebrow">Offline data relay · Simulated prototype</p>
+            <h3>Field Relay</h3>
+            <p>Demonstrates how vehicles, robots, and sensors can keep collecting data when their connection drops, then sync up cleanly once back online without losing messages or saving duplicates. Tested through a simulated hub outage (27 queued messages survived a restart and recovered to 36 unique records; 55 automated tests; no physical radio hardware).</p>
+            <ul class="evidence-links"><li><a href="../projects/#field-relay">See project scope</a></li></ul>
+          </article>
+          <article class="card" id="kubernetes">
+            <p class="eyebrow">Offline software delivery · Reference lab</p>
+            <h3>Disconnected Kubernetes &amp; Zarf</h3>
+            <p>Packaged a web app and everything it needs into a single offline bundle and deployed it on a disconnected lab cluster, with step-by-step checks confirming it launched without touching the public internet.</p>
+            <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/blob/main/k3s-airgap-gitops-platform/validation.md">Read validation notes ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/k3s-airgap-gitops-platform">Inspect package &amp; configs ↗</a></li></ul>
+          </article>
+          <article class="card" id="edge-readiness">
+            <p class="eyebrow">Pre-flight check tool · Python CLI</p>
+            <h3>Edge Deployment Readiness Kit</h3>
+            <p>When a remote site can’t just re-download a bad file, mistakes have to be caught before launch. This tool checks that every staged file matches the exact approved version and hardware type before an operator proceeds.</p>
+            <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/blob/main/edge-readiness/reports/blocked.json">See a blocked release ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/edge-readiness">Source, tests &amp; reports ↗</a></li></ul>
+          </article>
+          <article class="card" id="migration">
+            <p class="eyebrow">Safe data migration · Verified lab rehearsal</p>
+            <h3>GrizzWorks data importer</h3>
+            <p>Catches bad dates, missing customer links, and duplicate records in legacy spreadsheets before importing them into GrizzWorks. Produces a separate verified backup so original shop data is never overwritten, and prevents duplicate imports if run twice.</p>
+            <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/blob/main/grizzworks-migration/reports/lab-result.json">Read test result ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/grizzworks-migration">Tool, tests &amp; cutover plan ↗</a></li></ul>
+          </article>
+          <article class="card" id="shop-ops">
+            <p class="eyebrow">Local shop scheduling · Self-hosted app</p>
+            <h3>Shop Ops dashboard</h3>
+            <p>A scheduling board, calendar, and TV wall display for tracking equipment drop-off and pickup. Runs on a single computer or stays in sync across a local office network, and includes a tested importer for bringing over older spreadsheet records.</p>
+            <ul class="evidence-links"><li><a href="../MTMAdash/">Open the dashboard</a></li><li><a href="https://github.com/cec406/applications/tree/main/MTMAdash">Source &amp; tests ↗</a></li></ul>
+          </article>
+          <article class="card" id="range">
+            <p class="eyebrow">Hands-on training · Browser workspace</p>
+            <h3>Grizzly Range</h3>
+            <p>Combines five interactive training apps into one browser desktop with 12 graded exercises covering command-line basics, Git, security awareness, and incident investigation—letting learners practice safely without touching a live system.</p>
+            <ul class="evidence-links"><li><a href="../range/">Open the workspace</a></li><li><a href="https://github.com/cec406/grizzlyse/tree/main/range">Review the source ↗</a></li></ul>
+          </article>
+          <article class="card" id="aft-forge">
+            <p class="eyebrow">Offline web app · React &amp; TypeScript</p>
+            <h3>AFT Forge</h3>
+            <p>An installable fitness planner that works offline on a phone or desktop, saving profiles and workout logs directly on the device with easy backup exports and no account required.</p>
+            <ul class="evidence-links"><li><a href="../aft-forge/">Open the planner</a></li><li><a href="https://github.com/cec406/grizzlyse/blob/main/.github/workflows/deploy.yml">Read the build workflow ↗</a></li></ul>
+          </article>
+          <article class="card" id="delivery">
+            <p class="eyebrow">Release process · Reference pipeline</p>
+            <h3>Build, scan, test, and hand off</h3>
+            <p>An automated release template that builds a software package, scans it for security issues, and runs a quick live health check—paired with a plain-language deployment playbook covering launch checks and recovery ownership.</p>
+            <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/tree/main/container-delivery">Inspect release template ↗</a></li><li><a href="../solutions.html">Read deployment playbook</a></li></ul>
+          </article>
+          <article class="card" id="python">
+            <p class="eyebrow">Data integrity · Python &amp; SQLite</p>
+            <h3>Duplicate-safe accounting reference</h3>
+            <p>A lightweight Python database example showing how to keep financial entries balanced and prevent double-charging if the same transaction is sent twice—alongside desktop apps, games, and defensive utilities in the full catalog.</p>
+            <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/tree/main/shop-operations">Run the Python example ↗</a></li><li><a href="../projects/#python">Browse Python projects</a></li></ul>
+          </article>
+        </div>
+        <div class="actions"><a class="button outline" href="../projects/">Browse the full project catalog</a><a class="button outline" href="../lab.html">Explore the Engineering Lab</a></div>
+      </div>
+    </section>
+
+    <section id="contact" class="field-band" aria-labelledby="contact-heading">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">04 / Direct contact</p>
+          <h2 id="contact-heading">Need an FDE who can ship code and run the field?</h2>
+          <p class="lede">I’m targeting Forward-Deployed Engineer roles in defense tech and mission-critical enterprise teams—embedding with operators, getting systems working under real-world constraints, and leaving teams trained to own them. Based in Montana (Mountain Time); ready to travel and deploy.</p>
+        </div>
+        <div class="card contact-card">
+          <h3>Caleb E. Clark</h3>
+          <address>
+            <a href="tel:+14064398127">(406) 439-8127</a>
+            <a href="mailto:cclark@grizzlyse.com?subject=Forward-Deployed%20Engineer%20Role%20%E2%80%94%20Caleb%20Clark">cclark@grizzlyse.com</a>
+          </address>
+          <ul class="evidence-links" aria-label="Professional profiles"><li><a href="https://www.linkedin.com/in/caleb-clark-4a638b28b/">LinkedIn ↗</a></li><li><a href="https://github.com/cec406">GitHub ↗</a></li></ul>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap foot">
-      <p>Caleb Clark · Engineering portfolio</p>
-      <nav aria-label="Footer navigation"><a href="https://github.com/cec406/Projects">GitHub evidence index ↗</a><a href="https://github.com/cec406/grizzlyse">Site source ↗</a><a href="../">Grizzly business site ↗</a></nav>
+      <p>Caleb E. Clark · Forward-Deployed Engineer</p>
+      <nav aria-label="Footer navigation"><a href="https://github.com/cec406/Projects">Engineering repositories ↗</a><a href="https://github.com/cec406/grizzlyse">Site source ↗</a><a href="../">Grizzly business site</a></nav>
     </div>
   </footer>
 </body>
