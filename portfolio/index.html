@@ -176,6 +176,13 @@
             <p>A versioned container reference illustrates an image build, a vulnerability scan, and a smoke test. My deployment playbook shows how I’d set go-live criteria, verify a workflow from an operator’s device, and document who owns recovery.</p>
             <ul class="evidence-links"><li><a href="../solutions.html">Read the deployment playbook ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/container-delivery">Inspect the container delivery reference ↗</a></li></ul>
           </article>
+          <article class="card" id="field-relay">
+            <p class="eyebrow">Offline-first telemetry · Synthetic prototype</p>
+            <h3>Field Relay</h3>
+            <p>Simulated vehicle, robot, and sensor nodes use three durable queues to send telemetry to a Tailscale-private hub. A loopback rehearsal stops the hub, reopens the queues, and retries; matching event IDs and contents are acknowledged without a second stored record.</p>
+            <p>Generic JSON capture is included, but no real device, radio, or SATCOM adapter. Verified with 55 Python tests and 8 UI fixtures. Source publication is pending.</p>
+            <ul class="evidence-links"><li><a href="../projects/#field-relay">See the catalog entry</a></li><li><a href="https://github.com/cec406">GitHub profile ↗</a></li></ul>
+          </article>
           <article class="card" id="superlab">
             <p class="eyebrow">K3s · Private lab</p>
             <h3>Recovering a Stalled Kubernetes Cluster</h3>
