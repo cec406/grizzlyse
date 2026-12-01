@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Superlab | Platform Engineering Case Study | Grizzly System Engineering</title>
+    <meta name="description" content="How Superlab monitors a private K3s cluster, tests and packages an operator console, and diagnoses a blocked maintenance drain.">
+    <link rel="canonical" href="https://grizzlyse.com/projects/superlab/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Superlab | Platform Engineering Case Study">
+    <meta property="og:description" content="A private K3s lab for operator tooling, software delivery, and incident diagnosis. What worked, what didn't, and what remains to verify.">
+    <meta property="og:url" content="https://grizzlyse.com/projects/superlab/">
+    <style>
+        :root {
+            color-scheme: dark;
+            --bg: #0f172a;
+            --surface: #1e293b;
+            --line: #334155;
+            --white: #f8fafc;
+            --text: #cbd5e1;
+            --muted: #a5b4c8;
+            --amber: #fbbf24;
+            --green: #86efac;
+            --mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+        h1, h2, h3 { margin: 0; color: var(--white); line-height: 1.12; letter-spacing: -.035em; }
+        p { margin: 0; }
+        a { color: var(--amber); text-underline-offset: .22em; }
+        a:hover { color: var(--white); }
+        :focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+        .wrap { width: min(72rem, calc(100% - clamp(2rem, 7vw, 6rem))); margin-inline: auto; }
+        .label { color: var(--amber); font: 700 .75rem/1.45 var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+        .small { color: var(--muted); font-size: .875rem; }
+        .skip { position: absolute; top: 1rem; left: 1rem; z-index: 2; padding: .7rem 1rem; background: var(--bg); transform: translateY(-200%); }
+        .skip:focus { transform: translateY(0); }
+        .topbar, .footer { background: #101929; }
+        .topbar { border-bottom: 1px solid var(--line); }
+        .topbar .wrap, .footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between; align-items: center; }
+        .topbar .wrap { padding-block: .85rem; }
+        .brand { color: var(--white); text-decoration: none; font-weight: 850; letter-spacing: -.025em; }
+        .brand span { color: var(--amber); }
+        .hero {
+            border-bottom: 1px solid var(--line);
+            background: radial-gradient(ellipse at 78% 0%, #d9770624, transparent 58%),
+                        radial-gradient(circle at 1px 1px, #fbbf2426 1px, transparent 0) 0 0 / 28px 28px,
+                        var(--bg);
+        }
+        .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, .55fr); align-items: end; gap: clamp(1.5rem, 5vw, 5rem); padding-block: clamp(2.75rem, 8vw, 6.75rem); }
+        h1 { margin: .65rem 0 .85rem; font-size: clamp(3rem, 10vw, 7.25rem); font-weight: 900; letter-spacing: -.075em; }
+        .lead { color: var(--white); font-size: clamp(1.2rem, 3vw, 1.65rem); font-weight: 700; line-height: 1.3; }
+        .intro { max-width: 39rem; margin-top: 1rem; }
+        .jump { display: flex; flex-wrap: wrap; gap: .5rem 1.35rem; align-items: center; margin-top: 1.5rem; font-size: .925rem; font-weight: 700; }
+        .button { display: inline-block; padding: .65rem 1rem; background: var(--amber); color: var(--bg); border-radius: .45rem; text-decoration: none; }
+        .button:hover { background: #fde68a; color: var(--bg); }
+        .panel { border: 1px solid var(--line); border-radius: .85rem; background: var(--surface); }
+        .snapshot { padding: clamp(1rem, 3vw, 1.5rem); box-shadow: 0 16px 40px #0b112080; }
+        .snapshot h2 { margin: .35rem 0 1rem; font-size: 1.25rem; }
+        .snapshot dl { margin: 0; }
+        .snapshot dl div { display: grid; grid-template-columns: minmax(4.5rem, auto) 1fr; align-items: baseline; gap: .5rem 1rem; border-top: 1px solid var(--line); padding-block: .72rem; }
+        .snapshot dl div:last-child { padding-bottom: 0; }
+        .snapshot dt { color: var(--white); font: 700 1.35rem/1.15 var(--mono); }
+        .snapshot dd { margin: 0; font-size: .875rem; line-height: 1.45; }
+        .section { padding-block: clamp(2.7rem, 7vw, 5.2rem); border-bottom: 1px solid var(--line); }
+        .section:nth-of-type(even) { background: #111c30; }
+        .section h2 { margin: .4rem 0 .75rem; font-size: clamp(1.8rem, 5vw, 2.75rem); }
+        .section-intro { max-width: 46rem; margin-bottom: 1.5rem; }
+        .section h3 { margin-bottom: .55rem; font-size: 1.2rem; }
+        figure { margin: 0; padding: clamp(1rem, 4vw, 1.65rem); }
+        .flow { list-style: none; margin: .85rem 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.6rem; }
+        .flow li { position: relative; padding: .9rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--bg); font-size: .875rem; line-height: 1.45; }
+        .flow li:nth-child(2) { border-color: #ac7b26; }
+        .flow strong { display: block; margin-bottom: .25rem; color: var(--white); font-size: 1rem; }
+        .arrow { position: absolute; inset: 50% auto auto calc(100% + .3rem); transform: translateY(-50%); color: var(--amber); font: 700 1rem/1 var(--mono); }
+        .arrow-mobile { display: none; }
+        figcaption { color: var(--muted); font-size: .875rem; }
+        .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+        .tradeoffs { margin-top: 1rem; }
+        .tile { padding: clamp(1rem, 3vw, 1.45rem); }
+        .tile .label { margin-bottom: .45rem; }
+        .label.observed { color: var(--green); }
+        .tile p + p { margin-top: .6rem; }
+        .tile p.label + h3 { margin-top: .35rem; }
+        .incident { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+        .timeline { list-style: none; margin: 0; padding: 0; }
+        .timeline li { border-left: 2px solid var(--line); padding: 0 0 1rem 1rem; }
+        .timeline li:last-child { padding-bottom: 0; border-color: var(--amber); }
+        .timeline h3 { margin: .2rem 0 .35rem; }
+        .callout { border-color: #896528; background: #272319; }
+        .footer .wrap { padding-block: 1.4rem; }
+        .footer a { font-weight: 700; }
+        @media (max-width: 52rem) {
+            .flow { grid-template-columns: 1fr; gap: 1.4rem; }
+            .arrow { display: none; }
+            .arrow-mobile { display: block; inset: calc(100% + .15rem) auto auto 1rem; transform: none; }
+        }
+        @media (max-width: 42rem) {
+            .hero .wrap, .columns, .incident { grid-template-columns: 1fr; }
+        }
+        @media print {
+            :root { color-scheme: light; --bg: #fff; --surface: #fff; --line: #999; --white: #111; --text: #222; --muted: #444; --amber: #714500; --green: #20593c; }
+            .topbar, .hero, .section:nth-of-type(even), .footer, .callout { background: #fff; }
+            .hero .wrap, .section { padding-block: 1.25rem; }
+            h1 { font-size: 3.25rem; }
+            .jump, .skip { display: none; }
+            .snapshot { box-shadow: none; }
+            .panel, .timeline li { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+        <nav class="wrap" aria-label="Site">
+            <a class="brand" href="../../index.html">GRIZZLY <span>SYSTEM ENGINEERING</span></a>
+            <a class="small" href="../index.html#engineering">&larr; All engineering projects</a>
+        </nav>
+    </header>
+    <main id="main">
+        <header class="hero">
+            <div class="wrap">
+                <div>
+                    <p class="label">Platform engineering case study · Caleb E. Clark</p>
+                    <h1>Superlab</h1>
+                    <p class="lead">Operating and packaging a private Kubernetes lab</p>
+                    <p class="intro">I built an operator console that stayed reachable while a blocked maintenance drain left the lab's workloads pending. After restoring scheduling, I installed the console in K3s from a local Zarf archive and verified the pod used the internal registry.</p>
+                    <nav class="jump" aria-label="On this page">
+                        <a class="button" href="#architecture">View architecture</a>
+                        <a href="#evidence">Evidence</a>
+                        <a href="#incident">Incident status</a>
+                    </nav>
+                </div>
+                <aside class="panel snapshot" aria-labelledby="snapshot-title">
+                    <p class="label">At a glance</p>
+                    <h2 id="snapshot-title">Evidence snapshot</h2>
+                    <dl>
+                        <div><dt>29</dt><dd>Tests in the initial console suite</dd></div>
+                        <div><dt>~20 MB</dt><dd>Zarf archive installed from local disk</dd></div>
+                        <div><dt>4 / 4</dt><dd>Configured HTTP checks responding after scheduling recovered</dd></div>
+                    </dl>
+                </aside>
+            </div>
+        </header>
+
+        <section class="section" id="architecture" aria-labelledby="architecture-title">
+            <div class="wrap">
+                <p class="label">01 / Architecture</p>
+                <h2 id="architecture-title">Network access and operational signals</h2>
+                <p class="section-intro">The console gives operators a view of service health and TLS certificate expiration. It also exposes metrics in Prometheus format so health signals can be collected outside the console UI.</p>
+                <figure class="panel">
+                    <p class="label">Logical view</p>
+                    <ol class="flow" role="list" aria-label="Logical operator access path">
+                        <li><strong>Operator</strong>Uses the private network to reach the console.<span class="arrow" aria-hidden="true">&rarr;</span><span class="arrow arrow-mobile" aria-hidden="true">&darr;</span></li>
+                        <li><strong>Tailscale</strong>Authenticates access at the network boundary.<span class="arrow" aria-hidden="true">&rarr;</span><span class="arrow arrow-mobile" aria-hidden="true">&darr;</span></li>
+                        <li><strong>Operator console</strong>Runs health and certificate checks; exposes Prometheus metrics.<span class="arrow" aria-hidden="true">&rarr;</span><span class="arrow arrow-mobile" aria-hidden="true">&darr;</span></li>
+                        <li><strong>K3s workloads</strong>Services monitored in the single-node lab.</li>
+                    </ol>
+                    <figcaption>Conceptual diagram. This public page does not connect to the lab or display live metrics.</figcaption>
+                </figure>
+                <div class="columns tradeoffs">
+                    <div class="panel tile">
+                        <h3>Network access is not app authentication</h3>
+                        <p>Tailscale provides an authenticated network boundary. The console does not implement its own login or per-user authorization. Its access model relies on the scope and configuration of the private network.</p>
+                    </div>
+                    <div class="panel tile">
+                        <h3>One node keeps the lab small</h3>
+                        <p>A single node is simpler to run, but it gives workloads nowhere else to land during a drain. The lab can exercise day-to-day operations without demonstrating high availability.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="evidence" aria-labelledby="evidence-title">
+            <div class="wrap">
+                <p class="label">02 / Evidence</p>
+                <h2 id="evidence-title">What was built and what was measured</h2>
+                <div class="columns">
+                    <div class="panel tile">
+                        <p class="label observed">Initial suite</p>
+                        <h3>29 automated console tests</h3>
+                        <p>The initial test suite gives the console a baseline for regression checks. The count describes the suite, not coverage of network access or end-to-end cluster behavior.</p>
+                    </div>
+                    <div class="panel tile">
+                        <p class="label observed">Scan snapshot</p>
+                        <h3>Container findings and inventory</h3>
+                        <p>On December 1, 2026, Trivy reported 59 high-severity findings in the original Debian-based build and no high or critical findings in the rebuilt Alpine image after patching and removing unused tooling. The release image was rescanned and inventoried in a CycloneDX SBOM. These are scan results, not a guarantee that the image is vulnerability-free.</p>
+                    </div>
+                    <div class="panel tile">
+                        <p class="label observed">Local archive install verified</p>
+                        <h3>Zarf package to running pod</h3>
+                        <p>The console reached Ready in a namespace configured to enforce the Restricted Pod Security Standard. The pod used the internal Zarf registry. A Kubernetes port-forward and a successful Prometheus scrape verified access to the cluster copy, which uses a ClusterIP service with no ingress.</p>
+                    </div>
+                    <div class="panel tile">
+                        <p class="label">Not yet tested</p>
+                        <h3>Clean-room offline install</h3>
+                        <p>The package was installed on a connected, already initialized lab. The archive is unsigned. An install with external connectivity deliberately blocked and a fresh cluster is still needed to validate a fully disconnected workflow.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="incident" aria-labelledby="incident-title">
+            <div class="wrap">
+                <p class="label">03 / Incident</p>
+                <h2 id="incident-title">A blocked maintenance drain</h2>
+                <p class="section-intro">On a single-node cluster, a policy that protects workloads during voluntary disruptions can also block maintenance when there is nowhere to schedule replacements.</p>
+                <div class="incident">
+                    <ol class="timeline" role="list">
+                        <li>
+                            <p class="label observed">Observed</p>
+                            <h3>20 pods in Pending</h3>
+                            <p>I observed 20 Pending pods during the incident. That's a snapshot, not a count of affected services or a measure of downtime.</p>
+                        </li>
+                        <li>
+                            <p class="label observed">Diagnosed</p>
+                            <h3>Kured drain blocked by a disruption budget</h3>
+                            <p>Kured, the Kubernetes reboot daemon, attempted to drain the node for maintenance. A PodDisruptionBudget (PDB) blocked voluntary eviction, and the single-node cluster offered no alternate scheduling capacity.</p>
+                        </li>
+                        <li>
+                            <p class="label observed">Service access restored</p>
+                            <h3>Schedulers and service checks recovered</h3>
+                            <p>I paused Kured and verified its drain pod was gone before restoring scheduling. All six persistent volume claims remained bound. The independent console then reported HTTP 200 on all four configured checks; this is not an end-to-end data integrity test.</p>
+                        </li>
+                    </ol>
+                    <aside class="panel tile callout" aria-labelledby="verification-title">
+                        <p class="label">Follow-up still open</p>
+                        <h3 id="verification-title">Scheduling recovered; maintenance did not finish</h3>
+                        <p>The OS reboot is still pending, automated drains remain paused, and a validated GitOps manifest fix awaits authenticated publication to the lab's Git server. Backup files were checked on-host, but an off-host recovery exercise is still needed.</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="source-title">
+            <div class="wrap">
+                <p class="label">04 / Source</p>
+                <h2 id="source-title">More from Caleb E. Clark</h2>
+                <p><a href="https://github.com/cec406">GitHub profile &nearr;</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/caleb-clark-4a638b28b/">LinkedIn &nearr;</a></p>
+                <p class="small">The Superlab source and runbooks are not published yet. The live lab is private.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap">
+            <p class="small">Grizzly System Engineering LLC</p>
+            <a href="../index.html#engineering">&larr; Back to engineering projects</a>
+        </div>
+    </footer>
+</body>
+</html>
