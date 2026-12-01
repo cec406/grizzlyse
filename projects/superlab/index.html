@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f172a">
-    <title>Superlab | Platform Engineering Case Study | Grizzly System Engineering</title>
-    <meta name="description" content="How Superlab monitors a private K3s cluster, tests and packages an operator console, and diagnoses a blocked maintenance drain.">
+    <title>Recovering a Stalled Kubernetes Cluster | Platform Engineering Case Study | Grizzly System Engineering</title>
+    <meta name="description" content="How I diagnosed a blocked maintenance drain, restored scheduling on a single-node K3s cluster, and verified recovery with an independent operator console.">
     <link rel="canonical" href="https://grizzlyse.com/projects/superlab/">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Superlab | Platform Engineering Case Study">
+    <meta property="og:title" content="Recovering a Stalled Kubernetes Cluster | Platform Engineering Case Study">
     <meta property="og:description" content="A private K3s lab for operator tooling, software delivery, and incident diagnosis. What worked, what didn't, and what remains to verify.">
     <meta property="og:url" content="https://grizzlyse.com/projects/superlab/">
     <style>
@@ -123,7 +123,7 @@
             <div class="wrap">
                 <div>
                     <p class="label">Platform engineering case study · Caleb E. Clark</p>
-                    <h1>Superlab</h1>
+                    <h1>Recovering a Stalled Kubernetes Cluster</h1>
                     <p class="lead">Operating and packaging a private Kubernetes lab</p>
                     <p class="intro">I built an operator console that stayed reachable while a blocked maintenance drain left the lab's workloads pending. After restoring scheduling, I installed the console in K3s from a local Zarf archive and verified the pod used the internal registry.</p>
                     <nav class="jump" aria-label="On this page">
@@ -238,7 +238,7 @@
                 <p class="label">04 / Source</p>
                 <h2 id="source-title">More from Caleb E. Clark</h2>
                 <p><a href="https://github.com/cec406">GitHub profile &nearr;</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/caleb-clark-4a638b28b/">LinkedIn &nearr;</a></p>
-                <p class="small">The Superlab source and runbooks are not published yet. The live lab is private.</p>
+                <p class="small">The operator console source and runbooks are not published yet. The live lab is private.</p>
             </div>
         </section>
     </main>
