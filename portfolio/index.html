@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10151c">
-  <title>Caleb E. Clark | Security, Systems &amp; Forward-Deployed Engineering</title>
-  <meta name="description" content="Caleb Clark’s portfolio: security operations, incident response, Python security automation, secure infrastructure, and forward-deployed systems engineering.">
+  <title>Caleb Clark | Forward-Deployed Engineer</title>
+  <meta name="description" content="Caleb Clark builds, secures, and supports practical systems for the people who rely on them. Explore projects in field engineering, infrastructure, cybersecurity, and local AI.">
   <link rel="canonical" href="https://grizzlyse.com/portfolio/">
   <link rel="icon" href="../assets/grizzly-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/field.css">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Caleb E. Clark | Security &amp; Systems Engineering">
-  <meta property="og:description" content="Security operations, Python security tooling, infrastructure hardening, and forward-deployed engineering—grounded in practical work and clearly scoped projects.">
+  <meta property="og:title" content="Caleb Clark | Forward-Deployed Engineer">
+  <meta property="og:description" content="Practical systems for real people: field engineering, private AI, secure infrastructure, and hands-on problem solving.">
   <meta property="og:url" content="https://grizzlyse.com/portfolio/">
   <meta property="og:image" content="https://grizzlyse.com/assets/share-caleb-clark.png">
   <meta property="og:image:width" content="1200">
@@ -23,10 +23,10 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="./" aria-current="page"><span class="mark" aria-hidden="true">&gt;_</span><span>Caleb Clark<small>Security &amp; Systems Engineering</small></span></a>
+      <a class="brand" href="./" aria-current="page"><span class="mark" aria-hidden="true">&gt;_</span><span>Caleb Clark<small>Engineering portfolio</small></span></a>
       <nav class="site-nav" aria-label="Portfolio navigation">
+        <a href="#work">Selected work</a>
         <a href="#security">Cybersecurity</a>
-        <a href="#work">Technical proof</a>
         <a href="#capabilities">Capabilities</a>
         <a href="../projects/">Project catalog</a>
         <a href="https://github.com/cec406">GitHub ↗</a>
@@ -39,33 +39,31 @@
     <section class="hero" aria-labelledby="intro-heading">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Cybersecurity · Secure Systems · Forward-Deployed Engineering</p>
-          <h1 class="portfolio-title" id="intro-heading">Caleb Clark <span>Security &amp; Systems Engineer</span></h1>
-          <p class="lede"><strong>I build, secure, and troubleshoot systems that people rely on.</strong> My background spans Army National Guard cyber work, federal systems administration, security automation, and hands-on integration. From Python security tools and vulnerability remediation to private field networks, offline AI, and operator-facing software, I work across the stack and document what teams need to sustain it.</p>
+          <p class="eyebrow">Field engineering · Secure systems · Applied AI</p>
+          <h1 class="portfolio-title" id="intro-heading">Caleb Clark <span>Forward-Deployed Engineer</span></h1>
+          <p class="lede"><strong>I build, secure, and troubleshoot systems that people rely on.</strong> I work hands-on with the people using the technology: connecting the pieces, solving problems, and helping teams feel confident running what we build. My background in cybersecurity and infrastructure helps me deliver systems with security in mind.</p>
           <ul class="creds" aria-label="Credentials">
             <li>U.S. Citizen</li>
-            <li>Active DoD Clearance</li>
             <li>CompTIA Security+</li>
-            <li>Open to field travel &amp; deployments</li>
+            <li>Open to field travel</li>
           </ul>
           <div class="actions">
-            <a class="button" href="#security">Explore security work</a>
-            <a class="button outline" href="#work">Inspect the technical proof</a>
-            <a class="button outline" href="#contact">Call or email directly</a>
-            <a class="button outline" href="https://github.com/cec406/Projects/blob/main/FDE-WALKTHROUGH.md">15-minute technical review ↗</a>
+            <a class="button" href="#work">Explore my work</a>
+            <a class="button outline" href="#security">Security projects</a>
+            <a class="button outline" href="#contact">Get in touch</a>
           </div>
         </div>
         <nav class="console" aria-label="Portfolio highlights">
           <p class="console-title"><span aria-hidden="true">&gt;_</span> Security &amp; engineering highlights</p>
           <ul class="manifest">
-            <li><b aria-hidden="true">SEC</b><div><a href="#security">Cybersecurity &amp; automation</a><p>Explore security assessment tools, infrastructure hardening, incident-response resources, and training.</p></div></li>
-            <li><b aria-hidden="true">01</b><div><a href="#local-ai">Portable Offline AI</a><p>Private AI assistants that run right on a Windows laptop—no internet or cloud account required.</p></div></li>
+            <li><b aria-hidden="true">01</b><div><a href="#local-ai">Portable Offline AI</a><p>Run AI locally on a compatible Windows laptop, even when internet access is unavailable.</p></div></li>
             <li><b aria-hidden="true">02</b><div><a href="#infrastructure">Field Mapping &amp; Private Network</a><p>Connected live field mapping tools and internal servers over Starlink with secure remote access.</p></div></li>
-            <li><b aria-hidden="true">03</b><div><a href="#superlab">Recovering a Stalled Server Cluster</a><p>Diagnosed a blocked maintenance drain after 20 pods became pending, restored scheduling, and packaged a service-health console for local installation.</p></div></li>
-            <li><b aria-hidden="true">04</b><div><a href="#cot-edge-gateway">Go CoT Edge Gateway</a><p>Explore a synthetic CoT integration with REST, gRPC, and store-and-forward delivery.</p></div></li>
-            <li><b aria-hidden="true">05</b><div><a href="#mavlink-replay">C++ UAS Telemetry Diagnostics</a><p>Replay synthetic MAVLink data and investigate framing, integrity, and sequence gaps.</p></div></li>
+            <li><b aria-hidden="true">03</b><div><a href="#superlab">Recovering a Stalled Server Cluster</a><p>Diagnosed a stalled maintenance process, restored scheduling, and packaged a health dashboard.</p></div></li>
+            <li><b aria-hidden="true">04</b><div><a href="#cot-edge-gateway">Edge Gateway</a><p>A simulated system that holds information during an outage and forwards it when the connection returns.</p></div></li>
+            <li><b aria-hidden="true">05</b><div><a href="#mavlink-replay">Telemetry Diagnostics</a><p>A tool for investigating missing or damaged messages using simulated flight data.</p></div></li>
             <li><b aria-hidden="true">06</b><div><a href="#grizzworks">End-to-End Shop Operations App</a><p>Custom software taking a repair shop from live work orders on a wall screen straight through inventory and invoicing.</p></div></li>
-            <li><b aria-hidden="true">07</b><div><a href="#release-board">JavaScript Release Board</a><p>Try an evidence-backed deployment handoff board in your browser.</p></div></li>
+            <li><b aria-hidden="true">07</b><div><a href="#release-board">Release Board</a><p>A browser-based board that helps teams track the checks needed before a software release.</p></div></li>
+            <li><b aria-hidden="true">SEC</b><div><a href="#security">Cybersecurity &amp; automation</a><p>Security assessments, infrastructure protection, incident-response resources, and training.</p></div></li>
           </ul>
         </nav>
       </div>
@@ -82,47 +80,11 @@
       </div>
     </div>
 
-    <section id="security" aria-labelledby="security-heading">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Cybersecurity / Experience &amp; projects</p>
-          <h2 id="security-heading">Investigate, automate, and strengthen defenses</h2>
-          <p class="lede">I bring a systems administrator’s view of security: understand the infrastructure, investigate what changed, document the findings, and help teams address the risk. The examples below distinguish professional experience, independent tools, and simulated training.</p>
-        </div>
-        <div class="grid project-grid">
-          <article class="card">
-            <p class="eyebrow">Cyber experience · Investigation</p>
-            <h3>Incident response &amp; forensics</h3>
-            <p>My cyber work, college education, and personal labs included authorized security assessments, incident-response triage, and host and network forensic techniques. My experience includes packet analysis and tools such as Wireshark, Autopsy, and Volatility; EnCase and FTK also feature in lab and coursework. These activities span different settings, and not all were part of my Guard role.</p>
-            <ul class="evidence-links"><li><a href="../lab.html#security">Explore security and forensics notes</a></li><li><a href="../incident.html">Read the first-hour incident guide</a></li></ul>
-          </article>
-          <article class="card">
-            <p class="eyebrow">Independent projects · Python security tooling</p>
-            <h3>Automate authorized security assessments</h3>
-            <p>Apache Tomcat Breaker coordinates Nmap service discovery and Hydra credential testing. I used it during authorized penetration tests to recover credentials; the public write-up omits client and target details. Grizzly Security Scan uses Nmap to identify exposed services and produce assessment reports. These tools support authorized assessments, not automated incident response.</p>
-            <ul class="evidence-links"><li><a href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/Apache_Breaker">Apache Tomcat Breaker source ↗</a></li><li><a href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/GrizzlyScanner">Grizzly Security Scan source ↗</a></li></ul>
-          </article>
-          <article class="card">
-            <p class="eyebrow">Federal IT · Security engineering</p>
-            <h3>Secure and sustain infrastructure</h3>
-            <p>As an Information System Security Officer, I supported security plans, NIST SP 800-53 controls, vulnerability scanning, remediation tracking, and authorization-to-operate activities. My systems work includes Ubuntu and Windows administration, Wazuh security alerting, CrowdSec, and Python, PowerShell, and Bash automation.</p>
-            <ul class="evidence-links"><li><a href="#infrastructure">Workplace private-access case study</a></li><li><a href="#superlab">Lab recovery and container scanning</a></li></ul>
-          </article>
-          <article class="card">
-            <p class="eyebrow">Documentation · Synthetic training</p>
-            <h3>Make the next step understandable</h3>
-            <p>I write practical guides and build training tools that help users recognize problems, record observations, and hand off clearly. Grizzly Range uses fictional cases and browser-based simulations; it is not a live network or an actual investigation.</p>
-            <ul class="evidence-links"><li><a href="../range/">Open Grizzly Range</a></li><li><a href="../incident.html">Read the incident guide</a></li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section id="work" class="shade" aria-labelledby="work-heading">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">01 / Technical proof</p>
-          <h2 id="work-heading">Understand the mission. Build, deploy, and hand it over running.</h2>
+          <p class="eyebrow">01 / Selected work</p>
+          <h2 id="work-heading">Understand the problem. Build, deploy, and hand it over running.</h2>
           <p class="lede">These samples show workplace deployments, hands-on labs, and synthetic prototypes. Each one links to the technical details and the evidence behind it.</p>
           <nav aria-label="Browse evidence by technology">
             <ul class="tags">
@@ -145,9 +107,9 @@
               <ul class="tags" aria-label="Technologies"><li>Arch WSL</li><li>Ollama</li><li>GPU Inference</li><li>Open WebUI</li><li>Tailscale</li></ul>
             </div>
             <div>
-              <p><strong>The problem:</strong> Field teams need access to useful AI tools when internet access or cloud services aren’t available. I built a private AI environment that runs locally on a compatible Windows laptop using WSL and its GPU, with Open WebUI providing a browser interface for the team.</p>
-              <p><strong>Built to hand off, not rebuild:</strong> I packaged the WSL environment, local models sized to the laptop’s GPU memory (up to 24B parameters), and job-specific tools for transfer to compatible Windows hardware. The receiving host’s drivers and the browser interface may need separate staging. When connectivity is available, Tailscale can provide private access to on-site inference.</p>
-              <p><strong>Scope note:</strong> The public repository is a clean reference guide and test setup—not the original workplace image or private tools.</p>
+              <p><strong>The problem:</strong> People need useful AI tools even when internet access isn’t available. I built an environment that runs AI models locally on a compatible Windows laptop, with a familiar browser interface for the people using it.</p>
+              <p><strong>Built to hand off:</strong> I packaged the AI software, models, and job-specific tools for transfer to compatible hardware instead of rebuilding the environment from scratch. The receiving computer’s drivers and browser interface may need separate setup. When a network is available, users can also connect privately to an on-site AI system.</p>
+              <p><strong>Scope note:</strong> The public repository is a reference guide and test setup. It doesn’t include the original system image or private tools.</p>
               <ul class="evidence-links" aria-label="Local AI evidence"><li><a href="https://github.com/cec406/Projects/blob/main/local-ai-deployment/wsl-portability.md">Read the portability guide ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/local-ai-deployment">See the reference setup &amp; checks ↗</a></li></ul>
             </div>
           </article>
@@ -172,8 +134,8 @@
               <ul class="tags" aria-label="Technologies"><li>Kubernetes (K3s)</li><li>Zarf</li><li>Prometheus</li><li>Trivy</li><li>SBOM</li></ul>
             </div>
             <div>
-              <p><strong>Troubleshoot &amp; recover:</strong> In my single-node K3s lab, I investigated 20 pending pods and traced the problem to an automated drain blocked by a disruption budget. I paused the drain and restored scheduling. Six persistent-volume claims remained bound, and four configured HTTP checks returned 200; those checks did not prove data integrity or complete the pending OS reboot.</p>
-              <p><strong>Harden &amp; package:</strong> On the scan date, Trivy reported 59 HIGH findings in the original image and zero HIGH or CRITICAL findings in the rebuilt image. I generated an SBOM, ran 29 tests, and installed a roughly 20 MB Zarf package on an initialized, connected lab cluster. A fully isolated fresh-cluster installation remains untested.</p>
+              <p><strong>Troubleshoot &amp; recover:</strong> In my private lab, an automated maintenance process left 20 workloads waiting to start. I identified the rule blocking maintenance, paused the process, and restored scheduling. All six storage claims remained bound and four service checks passed; those checks did not prove data integrity, and the system reboot remained outstanding.</p>
+              <p><strong>Harden &amp; package:</strong> I rebuilt the dashboard software to reduce security findings: a scan found 59 high-severity issues in the original image and none high or critical in the rebuilt image. I ran 29 tests and installed it from a local package on an existing, connected lab cluster. A fresh, fully offline installation remains untested.</p>
               <ul class="evidence-links" aria-label="Cluster recovery evidence"><li><a href="../projects/superlab/">Read the incident timeline</a></li><li><a href="https://github.com/cec406/Projects/blob/main/superlab/docs/incident-kured-drain.md">Review diagnosis &amp; follow-up ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/superlab/docs/supply-chain.md">Inspect scan &amp; package evidence ↗</a></li></ul>
             </div>
           </article>
@@ -185,21 +147,21 @@
               <ul class="tags" aria-label="Technologies"><li>Go</li><li>DNS / TCP</li><li>HTTP / TLS</li><li>Concurrent checks</li><li>Redacted reports</li></ul>
             </div>
             <div>
-              <p><strong>The field question:</strong> Before deploying, which explicitly authorized dependencies can this machine actually reach—and which failures need the network or service owner’s attention?</p>
-              <p><strong>The tool:</strong> A Go CLI runs a bounded set of DNS, TCP, HTTP, and certificate checks from a reviewed plan. It distinguishes required failures from optional warnings and produces text, JSON, or a self-contained HTML handoff. The sample report uses synthetic loopback services; it is not a security audit or a guarantee of operational readiness.</p>
+              <p><strong>The question:</strong> Before installing a system, can it reach the services it needs? If not, what should the team check?</p>
+              <p><strong>The tool:</strong> I built a Go application that checks a defined list of network connections and produces a report for the people responsible for them. The sample uses fictional local services; it is not a security audit or a guarantee that a site is ready.</p>
               <ul class="evidence-links" aria-label="Site Survey evidence"><li><a href="../site-survey/example.html">View the synthetic handoff report ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/site-survey">Run the Go tool and tests ↗</a></li></ul>
             </div>
           </article>
 
           <article class="card" id="cot-edge-gateway">
             <div>
-              <p class="eyebrow">Tactical integration lab · Go + gRPC + REST</p>
+              <p class="eyebrow">Systems integration lab · Go + gRPC + REST</p>
               <h3>CoT Edge Gateway <span>· Go</span></h3>
               <ul class="tags" aria-label="Technologies"><li>Go</li><li>gRPC / Protobuf</li><li>REST API</li><li>Cursor-on-Target XML</li><li>Store-and-forward</li></ul>
             </div>
             <div>
-              <p><strong>The integration problem:</strong> When a connection goes down, operators still need a way to capture and forward useful information. This lab explores how a Cursor-on-Target (CoT) adapter can accept events over TCP or UDP, queue them locally, and expose normalized data through REST and gRPC.</p>
-              <p><strong>The engineering:</strong> The Go prototype validates XML, handles TCP framing and duplicate events, persists a bounded queue, and retries delivery after an outage. It includes a diagnostic view, integration tests, and a measured parsing benchmark. The events and coordinates are synthetic; this is not a certified ATAK integration or a field deployment.</p>
+              <p><strong>The problem:</strong> When a connection goes down, people still need to capture information and send it when service returns.</p>
+              <p><strong>The prototype:</strong> I built a Go application that checks incoming messages, holds them locally, and retries delivery after an outage. It includes a diagnostic view and automated tests. The data is fictional; this is not a certified ATAK integration or a field deployment.</p>
               <ul class="evidence-links" aria-label="CoT Edge Gateway evidence"><li><a href="https://github.com/cec406/Projects/tree/main/cot-edge-gateway">Inspect the Go and gRPC source ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/cot-edge-gateway/reports/benchmark.json">Review the XML parsing benchmark ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/cot-edge-gateway/README.md">Read the architecture and limits ↗</a></li></ul>
             </div>
           </article>
@@ -211,8 +173,8 @@
               <ul class="tags" aria-label="Technologies"><li>C++20</li><li>MAVLink v2</li><li>X.25 CRC</li><li>Stream framing</li><li>Benchmarks</li></ul>
             </div>
             <div>
-              <p><strong>The diagnostic need:</strong> Field engineers need a way to inspect recorded UAS telemetry, investigate missing or corrupted frames, and test parser behavior without connecting to live flight hardware.</p>
-              <p><strong>The engineering:</strong> A C++20 library and CLI incrementally decodes a documented subset of MAVLink v2 across fragmented reads, checks CRCs, estimates sequence gaps, and reports malformed input. Tests include synthetic captures and independently generated protocol vectors. No physical UAS or flight hardware was tested.</p>
+              <p><strong>The problem:</strong> Engineers need to investigate missing or damaged aircraft telemetry without connecting to flight hardware.</p>
+              <p><strong>The tool:</strong> I built a C++ application that reads recorded messages, checks their integrity, and reports possible gaps or malformed data. Tests use fictional recordings and independent protocol examples; no physical aircraft or flight hardware was tested.</p>
               <ul class="evidence-links" aria-label="MAVLink Telemetry Replay evidence"><li><a href="https://github.com/cec406/Projects/tree/main/mavlink-replay">Inspect the C++ parser and tests ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/mavlink-replay/reports/benchmark.json">Review the in-memory parser benchmark ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/mavlink-replay/README.md">Read protocol scope and limits ↗</a></li></ul>
             </div>
           </article>
@@ -229,6 +191,42 @@
               <p><strong>Data integrity:</strong> Posting an invoice updates receivables, journal entries, and linked inventory. Corrections use reversal entries rather than silently editing posted records. Automated tests exercise the accounting logic and browser workflows; the public demo uses fictional data.</p>
               <ul class="evidence-links" aria-label="GrizzWorks evidence"><li><a href="../dashboard/?demo=1#/workorders">Try the live demo board</a></li><li><a href="https://github.com/cec406/Projects/tree/main/grizzworks-engine">Read the engine and tests ↗</a></li><li><a href="https://github.com/cec406/applications/tree/main/dashboard">Review server &amp; setup docs ↗</a></li></ul>
             </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="security" aria-labelledby="security-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Cybersecurity / Experience &amp; projects</p>
+          <h2 id="security-heading">Security is part of the job</h2>
+          <p class="lede">A system needs to be secure as well as useful. I bring experience investigating problems, finding and addressing vulnerabilities, and helping teams understand and reduce risk.</p>
+        </div>
+        <div class="grid project-grid">
+          <article class="card">
+            <p class="eyebrow">Investigation · Work, coursework &amp; labs</p>
+            <h3>Incident response &amp; forensics</h3>
+            <p>Across work, coursework, and personal labs, I’ve practiced authorized security assessments, incident-response triage, and host and network forensics. My experience includes packet analysis and tools such as Wireshark, Autopsy, and Volatility. I also used EnCase and FTK in labs and coursework.</p>
+            <ul class="evidence-links"><li><a href="../lab.html#security">Explore security and forensics notes</a></li><li><a href="../incident.html">Read the first-hour incident guide</a></li></ul>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Independent projects · Python</p>
+            <h3>Security assessment tools</h3>
+            <p>I built tools to help with authorized security assessments: one supports service discovery and credential testing, while another identifies exposed services and produces reports. Client and target details are omitted; these tools are for authorized use.</p>
+            <ul class="evidence-links"><li><a href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/Apache_Breaker">Apache Tomcat Breaker source ↗</a></li><li><a href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/GrizzlyScanner">Grizzly Security Scan source ↗</a></li></ul>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Work experience · Security engineering</p>
+            <h3>Secure and sustain infrastructure</h3>
+            <p>At work, I helped maintain security plans, apply security controls, scan for vulnerabilities, and track fixes. I also administered Ubuntu and Windows systems, worked with security monitoring tools, and automated routine tasks with Python, PowerShell, and Bash.</p>
+            <ul class="evidence-links"><li><a href="#infrastructure">Workplace private-access case study</a></li><li><a href="#superlab">Lab recovery and container scanning</a></li></ul>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Documentation · Simulated training</p>
+            <h3>Make the next step understandable</h3>
+            <p>I write practical guides and build training tools that help users recognize problems, record observations, and hand off clearly. Grizzly Range uses fictional cases and browser-based simulations; it is not a live network or an actual investigation.</p>
+            <ul class="evidence-links"><li><a href="../range/">Open Grizzly Range</a></li><li><a href="../incident.html">Read the incident guide</a></li></ul>
           </article>
         </div>
       </div>
@@ -255,7 +253,7 @@
           <article class="card">
             <p class="eyebrow">03 · Harden &amp; verify</p>
             <h3>Deliver secure, repeatable rollouts</h3>
-            <p>Automate setup and patching, work within government security requirements, assess vulnerabilities, and use repeatable checks to verify a release before handoff.</p>
+            <p>Automate setup and patching, follow the team’s security requirements, assess vulnerabilities, and use repeatable checks to verify a release before handoff.</p>
           </article>
           <article class="card">
             <p class="eyebrow">04 · Train &amp; hand off</p>
@@ -277,20 +275,20 @@
             <p class="eyebrow">Release coordination · Node.js + browser JavaScript</p>
             <h3>Release Board</h3>
             <img class="preview" src="../assets/release-board-demo.webp" width="1200" height="917" loading="lazy" alt="Release Board demo with three fictional field releases and a readiness checklist.">
-            <p>Coordinate deployment handoff with evidence-backed checks, optimistic revisions, audit activity, and live updates. Try the fictional browser-local demo or run the self-hosted Node.js server on a trusted local network.</p>
+            <p>A shared board that helps teams track release checks and supporting evidence before deploying software. Try the browser demo with fictional data or run the server on a trusted local network.</p>
             <ul class="evidence-links"><li><a href="../release-board/?demo=1">Try the browser demo ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/release-board">Server, client &amp; tests ↗</a></li></ul>
           </article>
           <article class="card" id="systems-tools">
             <p class="eyebrow">Go · Local-first service and CLI</p>
             <h3>Field Journal · Go</h3>
             <img class="preview" src="../assets/field-journal-demo.webp" width="1200" height="917" loading="lazy" alt="Field Journal dashboard showing six synthetic operations entries and a local entry form.">
-            <p>A local operations journal with a CLI, embedded dashboard, REST API, and append-only event log. Repeat-safe event IDs, startup replay, and tests make the data-handling decisions inspectable.</p>
+            <p>A local journal for operations notes, issues, and handoffs. It includes a dashboard and a record of changes, with tests for saving and recovering entries.</p>
             <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/tree/main/field-journal">Go source, quick start &amp; tests ↗</a></li></ul>
           </article>
           <article class="card" id="stock-reconcile">
             <p class="eyebrow">C++20 · Offline inventory audit CLI</p>
             <h3>Stock Reconcile · C++20</h3>
-            <p>A dependency-free C++ tool for reconciling opening stock with movement CSVs. It catches malformed rows, conflicting event IDs, negative balances, and low stock, producing deterministic reports for an operator or automated handoff check.</p>
+            <p>A C++ tool that checks inventory records against a starting count. It flags invalid entries, conflicting records, negative balances, and low stock, then produces a report.</p>
             <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/tree/main/stock-reconcile">C++ source, fixtures &amp; tests ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/stock-reconcile/expected">Sample reports ↗</a></li></ul>
           </article>
           <article class="card" id="field-relay">
@@ -356,8 +354,8 @@
       <div class="wrap split">
         <div>
           <p class="eyebrow">04 / Direct contact</p>
-          <h2 id="contact-heading">Let’s talk about the mission and the people behind it.</h2>
-          <p class="lede">I’m interested in security engineering, security operations, DevSecOps, infrastructure, and forward-deployed roles supporting mission-critical teams. I’d welcome a technical walkthrough or a conversation about the problems your team is solving. Based in Montana (Mountain Time); open to remote work and field travel.</p>
+          <h2 id="contact-heading">Let’s talk about what your team is working on.</h2>
+          <p class="lede">I’m especially interested in forward-deployed engineering, and I’d also welcome opportunities in security, infrastructure, and systems engineering. I want to solve meaningful problems, work with people directly, and make technology useful and dependable. Based in Montana (Mountain Time); open to remote work and field travel.</p>
         </div>
         <div class="card contact-card">
           <h3>Caleb E. Clark</h3>
@@ -373,7 +371,7 @@
 
   <footer class="site-footer">
     <div class="wrap foot">
-      <p>Caleb E. Clark · Security &amp; Systems Engineering</p>
+      <p>Caleb Clark · Engineering portfolio</p>
       <nav aria-label="Footer navigation"><a href="https://github.com/cec406/Projects">Engineering repositories ↗</a><a href="https://github.com/cec406/grizzlyse">Site source ↗</a><a href="../">Grizzly business site</a></nav>
     </div>
   </footer>
