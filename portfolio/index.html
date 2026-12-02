@@ -9,6 +9,7 @@
   <link rel="canonical" href="https://grizzlyse.com/portfolio/">
   <link rel="icon" href="../assets/grizzly-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/field.css">
+  <link rel="stylesheet" href="../assets/portfolio.css">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Caleb Clark | Forward-Deployed Engineer">
   <meta property="og:description" content="Practical systems for real people: field engineering, private AI, secure infrastructure, and hands-on problem solving.">
@@ -53,19 +54,16 @@
             <a class="button outline" href="#contact">Get in touch</a>
           </div>
         </div>
-        <nav class="console" aria-label="Portfolio highlights">
-          <p class="console-title"><span aria-hidden="true">&gt;_</span> Security &amp; engineering highlights</p>
-          <ul class="manifest">
-            <li><b aria-hidden="true">01</b><div><a href="#local-ai">Portable Offline AI</a><p>Run AI locally on a compatible Windows laptop, even when internet access is unavailable.</p></div></li>
-            <li><b aria-hidden="true">02</b><div><a href="#infrastructure">Field Mapping &amp; Private Network</a><p>Connected live field mapping tools and internal servers over Starlink with secure remote access.</p></div></li>
-            <li><b aria-hidden="true">03</b><div><a href="#superlab">Recovering a Stalled Server Cluster</a><p>Diagnosed a stalled maintenance process, restored scheduling, and packaged a health dashboard.</p></div></li>
-            <li><b aria-hidden="true">04</b><div><a href="#cot-edge-gateway">Edge Gateway</a><p>A simulated system that holds information during an outage and forwards it when the connection returns.</p></div></li>
-            <li><b aria-hidden="true">05</b><div><a href="#mavlink-replay">Telemetry Diagnostics</a><p>A tool for investigating missing or damaged messages using simulated flight data.</p></div></li>
-            <li><b aria-hidden="true">06</b><div><a href="#grizzworks">End-to-End Shop Operations App</a><p>Custom software taking a repair shop from live work orders on a wall screen straight through inventory and invoicing.</p></div></li>
-            <li><b aria-hidden="true">07</b><div><a href="#release-board">Release Board</a><p>A browser-based board that helps teams track the checks needed before a software release.</p></div></li>
-            <li><b aria-hidden="true">SEC</b><div><a href="#security">Cybersecurity &amp; automation</a><p>Security assessments, infrastructure protection, incident-response resources, and training.</p></div></li>
-          </ul>
-        </nav>
+        <aside class="hero-feature" aria-labelledby="hero-feature-heading">
+          <div class="hero-feature-top"><span>PROJECT SPOTLIGHT</span><span>01 / 02</span></div>
+          <img src="../assets/grizzworks-demo.webp" width="1228" height="614" alt="GrizzWorks work-order board with fictional sample jobs.">
+          <div class="hero-feature-copy">
+            <p class="eyebrow">Built for the people doing the work</p>
+            <h2 id="hero-feature-heading">From the shop floor to the office.</h2>
+            <p>A work-order board, live display, inventory, and invoicing in one place.</p>
+            <a href="#grizzworks">Explore GrizzWorks <span aria-hidden="true">↗</span></a>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -105,6 +103,7 @@
               <p class="eyebrow">Applied AI · Portable laptop setup</p>
               <h3>Private, offline AI packaged to travel with the team</h3>
               <ul class="tags" aria-label="Technologies"><li>Arch WSL</li><li>Ollama</li><li>GPU Inference</li><li>Open WebUI</li><li>Tailscale</li></ul>
+              <figure class="project-visual"><img src="../assets/portable-ai-diagram.svg" width="720" height="405" loading="lazy" alt="Conceptual diagram showing a browser interface, local AI model, and task-specific tools on a portable computer."><figcaption>Conceptual view of the portable AI workspace</figcaption></figure>
             </div>
             <div>
               <p><strong>The problem:</strong> People need useful AI tools even when internet access isn’t available. I built an environment that runs AI models locally on a compatible Windows laptop, with a familiar browser interface for the people using it.</p>
@@ -145,6 +144,7 @@
               <p class="eyebrow">Field deployment · Go connectivity and handoff tool</p>
               <h3>Site Survey · Go</h3>
               <ul class="tags" aria-label="Technologies"><li>Go</li><li>DNS / TCP</li><li>HTTP / TLS</li><li>Concurrent checks</li><li>Redacted reports</li></ul>
+              <figure class="project-visual"><img src="../assets/site-survey-example.png" width="1200" height="720" loading="lazy" alt="Example Site Survey report showing checks against fictional services."><figcaption>Sample report using fictional services</figcaption></figure>
             </div>
             <div>
               <p><strong>The question:</strong> Before installing a system, can it reach the services it needs? If not, what should the team check?</p>
@@ -184,7 +184,6 @@
               <p class="eyebrow">Custom operations software · Live browser demo + self-hosted app</p>
               <h3>GrizzWorks: From shop floor work orders to final invoice</h3>
               <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Node.js</li><li>Live Updates</li><li>Docker</li></ul>
-              <img class="preview" src="../assets/grizzworks-demo.webp" width="1228" height="614" loading="lazy" alt="GrizzWorks board with sample work orders across four statuses.">
             </div>
             <div>
               <p><strong>The workflow:</strong> I built a shop-management browser demo and self-hostable app that brings work orders, a wall display, quotes, inventory, and invoicing together. The same core engine powers the public demo and the local Node.js server.</p>
