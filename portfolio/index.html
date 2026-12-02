@@ -156,11 +156,11 @@
             <div>
               <p class="eyebrow">Systems integration · Live workplace deployment</p>
               <h3>Field mapping and private remote access on site</h3>
-              <ul class="tags" aria-label="Technologies"><li>Ubuntu Server</li><li>TAK (ATAK / WinTAK)</li><li>Docker</li><li>Tailscale</li><li>Starlink &amp; Cisco</li></ul>
+              <ul class="tags" aria-label="Technologies"><li>Ubuntu Server</li><li>TAK (ATAK / WinTAK)</li><li>Docker / Dockge</li><li>Wazuh / CrowdSec</li><li>Prometheus / Grafana</li><li>Tailscale / Cloudflare Tunnel</li></ul>
             </div>
             <div>
-              <p><strong>What I built:</strong> Set up an on-site Linux server running TAK—a real-time mapping and situational awareness platform for phones and laptops—alongside internal team tools. Tied it directly into the site’s existing Starlink internet, Cisco router, firewall, and shared network storage.</p>
-              <p><strong>Security decision:</strong> Rather than exposing internal tools to the open internet, I set up private, named VPN access with Tailscale so authorized devices could connect cleanly from anywhere. The public write-up explains the architecture and daily health checks without exposing live workplace settings.</p>
+              <p><strong>What I built:</strong> Set up an on-site Ubuntu server running TAK—a real-time mapping and situational awareness platform for phones and laptops—alongside self-hosted team tools and containerized services. The environment included Starlink, a Cisco router, firewall services, and network storage, with Wazuh and CrowdSec for security and Prometheus and Grafana dashboards for visibility.</p>
+              <p><strong>Access and resilience:</strong> Tailscale and MagicDNS provided private named access; an MFA-protected Cloudflare Tunnel offered a separate access path when Tailscale was unavailable. The routes could share internet dependencies, and this is not a claim of automatic failover. Public notes omit live workplace configuration and data.</p>
               <ul class="evidence-links" aria-label="Infrastructure evidence"><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/architecture.md">Read the architecture write-up ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/operations.md">Review suggested operations checks ↗</a></li></ul>
             </div>
           </article>
