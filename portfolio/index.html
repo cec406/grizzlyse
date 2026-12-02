@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10151c">
-  <title>Caleb E. Clark | Forward-Deployed Engineer — Edge Systems &amp; Applied AI</title>
-  <meta name="description" content="Forward-Deployed Engineer building and integrating edge systems: TAK, disconnected K3s, applied AI, Go and gRPC, C++ telemetry diagnostics, and operator software.">
+  <title>Caleb E. Clark | Security, Systems &amp; Forward-Deployed Engineering</title>
+  <meta name="description" content="Caleb Clark’s portfolio: security operations, incident response, Python security automation, secure infrastructure, and forward-deployed systems engineering.">
   <link rel="canonical" href="https://grizzlyse.com/portfolio/">
   <link rel="icon" href="../assets/grizzly-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/field.css">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Caleb E. Clark | Forward-Deployed Engineer">
-  <meta property="og:description" content="Stand up the system, troubleshoot it, repair it, get it operational, and train operators in the field. Edge AI, tactical infrastructure, K3s recovery, and operational software.">
+  <meta property="og:title" content="Caleb E. Clark | Security &amp; Systems Engineering">
+  <meta property="og:description" content="Security operations, Python security tooling, infrastructure hardening, and forward-deployed engineering—grounded in practical work and clearly scoped projects.">
   <meta property="og:url" content="https://grizzlyse.com/portfolio/">
   <meta property="og:image" content="https://grizzlyse.com/assets/share-caleb-clark.png">
   <meta property="og:image:width" content="1200">
@@ -23,8 +23,9 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="./" aria-current="page"><span class="mark" aria-hidden="true">&gt;_</span><span>Caleb Clark<small>Forward-Deployed Engineer</small></span></a>
+      <a class="brand" href="./" aria-current="page"><span class="mark" aria-hidden="true">&gt;_</span><span>Caleb Clark<small>Security &amp; Systems Engineering</small></span></a>
       <nav class="site-nav" aria-label="Portfolio navigation">
+        <a href="#security">Cybersecurity</a>
         <a href="#work">Technical proof</a>
         <a href="#capabilities">Capabilities</a>
         <a href="../projects/">Project catalog</a>
@@ -38,9 +39,9 @@
     <section class="hero" aria-labelledby="intro-heading">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Tactical Edge · Disconnected Systems · Applied AI</p>
-          <h1 class="portfolio-title" id="intro-heading">Caleb Clark <span>Forward-Deployed Engineer</span></h1>
-          <p class="lede"><strong>I work alongside operators to understand the mission, solve the problem in front of us, and leave them with a system they can trust and sustain.</strong> From private field networks and offline AI to disconnected Kubernetes and operator-facing software, I bring hands-on systems integration and software engineering to environments where connectivity and time are limited. I’m motivated to support the people serving our country with practical, dependable technology.</p>
+          <p class="eyebrow">Cybersecurity · Secure Systems · Forward-Deployed Engineering</p>
+          <h1 class="portfolio-title" id="intro-heading">Caleb Clark <span>Security &amp; Systems Engineer</span></h1>
+          <p class="lede"><strong>I build, secure, and troubleshoot systems that people rely on.</strong> My background spans Army National Guard cyber work, federal systems administration, security automation, and hands-on integration. From Python security tools and vulnerability remediation to private field networks, offline AI, and operator-facing software, I work across the stack and document what teams need to sustain it.</p>
           <ul class="creds" aria-label="Credentials">
             <li>U.S. Citizen</li>
             <li>Active DoD Clearance</li>
@@ -48,14 +49,16 @@
             <li>Open to field travel &amp; deployments</li>
           </ul>
           <div class="actions">
-            <a class="button" href="#work">Inspect the technical proof</a>
+            <a class="button" href="#security">Explore security work</a>
+            <a class="button outline" href="#work">Inspect the technical proof</a>
             <a class="button outline" href="#contact">Call or email directly</a>
             <a class="button outline" href="https://github.com/cec406/Projects/blob/main/FDE-WALKTHROUGH.md">15-minute technical review ↗</a>
           </div>
         </div>
         <nav class="console" aria-label="Portfolio highlights">
-          <p class="console-title"><span aria-hidden="true">&gt;_</span> Core FDE proof</p>
+          <p class="console-title"><span aria-hidden="true">&gt;_</span> Security &amp; engineering highlights</p>
           <ul class="manifest">
+            <li><b aria-hidden="true">SEC</b><div><a href="#security">Cybersecurity &amp; automation</a><p>Explore security assessment tools, infrastructure hardening, incident-response resources, and training.</p></div></li>
             <li><b aria-hidden="true">01</b><div><a href="#local-ai">Portable Offline AI</a><p>Private AI assistants that run right on a Windows laptop—no internet or cloud account required.</p></div></li>
             <li><b aria-hidden="true">02</b><div><a href="#infrastructure">Field Mapping &amp; Private Network</a><p>Connected live field mapping tools and internal servers over Starlink with secure remote access.</p></div></li>
             <li><b aria-hidden="true">03</b><div><a href="#superlab">Recovering a Stalled Server Cluster</a><p>Diagnosed a blocked maintenance drain after 20 pods became pending, restored scheduling, and packaged a service-health console for local installation.</p></div></li>
@@ -78,6 +81,42 @@
         </dl>
       </div>
     </div>
+
+    <section id="security" aria-labelledby="security-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Cybersecurity / Experience &amp; projects</p>
+          <h2 id="security-heading">Investigate, automate, and strengthen defenses</h2>
+          <p class="lede">I bring a systems administrator’s view of security: understand the infrastructure, investigate what changed, document the findings, and help teams address the risk. The examples below distinguish professional experience, independent tools, and simulated training.</p>
+        </div>
+        <div class="grid project-grid">
+          <article class="card">
+            <p class="eyebrow">Cyber experience · Investigation</p>
+            <h3>Incident response &amp; forensics</h3>
+            <p>Army National Guard cyber work included authorized security assessments, incident-response triage, and host and network forensic techniques. My experience includes packet analysis and tools such as Wireshark, Autopsy, and Volatility; EnCase and FTK also feature in lab and coursework. Training and operational contexts vary by activity.</p>
+            <ul class="evidence-links"><li><a href="../lab.html#security">Explore security and forensics notes</a></li><li><a href="../incident.html">Read the first-hour incident guide</a></li></ul>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Independent projects · Python security tooling</p>
+            <h3>Automate authorized security assessments</h3>
+            <p>Apache Tomcat Breaker coordinates Nmap service discovery and Hydra credential testing; Grizzly Security Scan uses Nmap to identify exposed services and produce assessment reports. Both are source projects for explicitly authorized testing, not automated incident response.</p>
+            <ul class="evidence-links"><li><a href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/Apache_Breaker">Apache Tomcat Breaker source ↗</a></li><li><a href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/GrizzlyScanner">Grizzly Security Scan source ↗</a></li></ul>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Federal IT · Security engineering</p>
+            <h3>Secure and sustain infrastructure</h3>
+            <p>As an Information System Security Officer, I supported security plans, NIST SP 800-53 controls, vulnerability scanning, remediation tracking, and authorization-to-operate activities. My systems work includes Ubuntu and Windows administration, Wazuh security alerting, CrowdSec, and Python, PowerShell, and Bash automation.</p>
+            <ul class="evidence-links"><li><a href="#infrastructure">Workplace private-access case study</a></li><li><a href="#superlab">Lab recovery and container scanning</a></li></ul>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Documentation · Synthetic training</p>
+            <h3>Make the next step understandable</h3>
+            <p>I write practical guides and build training tools that help users recognize problems, record observations, and hand off clearly. Grizzly Range uses fictional cases and browser-based simulations; it is not a live network or an actual investigation.</p>
+            <ul class="evidence-links"><li><a href="../range/">Open Grizzly Range</a></li><li><a href="../incident.html">Read the incident guide</a></li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <section id="work" class="shade" aria-labelledby="work-heading">
       <div class="wrap">
@@ -318,13 +357,13 @@
         <div>
           <p class="eyebrow">04 / Direct contact</p>
           <h2 id="contact-heading">Let’s talk about the mission and the people behind it.</h2>
-          <p class="lede">I’m looking for a Forward-Deployed Engineer role supporting warfighters and other mission-critical teams—working alongside users, building and integrating dependable systems, and helping teams sustain them in the field. I’d welcome a technical walkthrough or a conversation about what your operators need. Based in Montana (Mountain Time); ready to travel and deploy.</p>
+          <p class="lede">I’m interested in security engineering, security operations, DevSecOps, infrastructure, and forward-deployed roles supporting mission-critical teams. I’d welcome a technical walkthrough or a conversation about the problems your team is solving. Based in Montana (Mountain Time); open to remote work and field travel.</p>
         </div>
         <div class="card contact-card">
           <h3>Caleb E. Clark</h3>
           <address>
             <a href="tel:+14064398127">(406) 439-8127</a>
-            <a href="mailto:cclark@grizzlyse.com?subject=Forward-Deployed%20Engineer%20Role%20%E2%80%94%20Caleb%20Clark">cclark@grizzlyse.com</a>
+            <a href="mailto:cclark@grizzlyse.com?subject=Engineering%20Opportunity%20%E2%80%94%20Caleb%20Clark">cclark@grizzlyse.com</a>
           </address>
           <ul class="evidence-links" aria-label="Professional profiles"><li><a href="https://www.linkedin.com/in/caleb-clark-4a638b28b/">LinkedIn ↗</a></li><li><a href="https://github.com/cec406">GitHub ↗</a></li></ul>
         </div>
@@ -334,7 +373,7 @@
 
   <footer class="site-footer">
     <div class="wrap foot">
-      <p>Caleb E. Clark · Forward-Deployed Engineer</p>
+      <p>Caleb E. Clark · Security &amp; Systems Engineering</p>
       <nav aria-label="Footer navigation"><a href="https://github.com/cec406/Projects">Engineering repositories ↗</a><a href="https://github.com/cec406/grizzlyse">Site source ↗</a><a href="../">Grizzly business site</a></nav>
     </div>
   </footer>
