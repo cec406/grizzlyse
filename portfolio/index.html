@@ -40,7 +40,7 @@
         <div>
           <p class="eyebrow">Tactical Edge · Disconnected Systems · Applied AI</p>
           <h1 class="portfolio-title" id="intro-heading">Caleb Clark <span>Forward-Deployed Engineer</span></h1>
-          <p class="lede"><strong>Drop me into a broken or austere environment and I will stand up the system, troubleshoot it, repair it, get it operational, and train the users to run it in the field.</strong> This portfolio is proof of what I build and operate—from offline GPU-backed AI and tactical field networks to hardened Kubernetes delivery and zero-dependency operational software.</p>
+          <p class="lede"><strong>I work alongside operators to understand the mission, solve the problem in front of us, and leave them with a system they can trust and sustain.</strong> From private field networks and offline AI to disconnected Kubernetes and operator-facing software, I bring hands-on systems integration and software engineering to environments where connectivity and time are limited. I’m motivated to support the people serving our country with practical, dependable technology.</p>
           <ul class="creds" aria-label="Credentials">
             <li>U.S. Citizen</li>
             <li>Active DoD Clearance</li>
@@ -58,7 +58,7 @@
           <ul class="manifest">
             <li><b aria-hidden="true">01</b><div><a href="#local-ai">Portable Offline AI</a><p>Private AI assistants that run right on a Windows laptop—no internet or cloud account required.</p></div></li>
             <li><b aria-hidden="true">02</b><div><a href="#infrastructure">Field Mapping &amp; Private Network</a><p>Connected live field mapping tools and internal servers over Starlink with secure remote access.</p></div></li>
-            <li><b aria-hidden="true">03</b><div><a href="#superlab">Recovering a Stalled Server Cluster</a><p>Diagnosed a stuck maintenance update, brought 20 stalled apps back online with zero lost data, and shipped a security-hardened offline installer.</p></div></li>
+            <li><b aria-hidden="true">03</b><div><a href="#superlab">Recovering a Stalled Server Cluster</a><p>Diagnosed a blocked maintenance drain after 20 pods became pending, restored scheduling, and packaged a service-health console for local installation.</p></div></li>
             <li><b aria-hidden="true">04</b><div><a href="#cot-edge-gateway">Go CoT Edge Gateway</a><p>Explore a synthetic CoT integration with REST, gRPC, and store-and-forward delivery.</p></div></li>
             <li><b aria-hidden="true">05</b><div><a href="#mavlink-replay">C++ UAS Telemetry Diagnostics</a><p>Replay synthetic MAVLink data and investigate framing, integrity, and sequence gaps.</p></div></li>
             <li><b aria-hidden="true">06</b><div><a href="#grizzworks">End-to-End Shop Operations App</a><p>Custom software taking a repair shop from live work orders on a wall screen straight through inventory and invoicing.</p></div></li>
@@ -71,10 +71,10 @@
     <div class="signals" aria-label="Field capability highlights">
       <div class="wrap">
         <dl>
-          <div><dt>Stand it up</dt><dd>Offline AI, mapping servers, Linux/Windows &amp; satellite links on whatever hardware is on site</dd></div>
-          <div><dt>Fix it fast</dt><dd>End-to-end troubleshooting—radios, wiring, networking, servers &amp; stuck software updates</dd></div>
-          <div><dt>Harden it</dt><dd>200+ regulated systems secured, vulnerabilities patched &amp; locked-down remote access</dd></div>
-          <div><dt>Train the team</dt><dd>200+ users and operators trained with plain-language guides to run systems themselves</dd></div>
+          <div><dt>Stand it up</dt><dd>Integrate offline AI, mapping services, Linux/Windows systems &amp; field networks</dd></div>
+          <div><dt>Find the problem</dt><dd>Troubleshoot across radios, wiring, networking, servers &amp; software</dd></div>
+          <div><dt>Harden it</dt><dd>Secure regulated systems, patch vulnerabilities &amp; protect remote access</dd></div>
+          <div><dt>Train the team</dt><dd>200+ users and operators trained with plain-language guides and hands-on support</dd></div>
         </dl>
       </div>
     </div>
@@ -83,7 +83,20 @@
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow">01 / Technical proof</p>
-          <h2 id="work-heading">Stand it up. Fix it when it breaks. Hand it over running.</h2>
+          <h2 id="work-heading">Understand the mission. Build, deploy, and hand it over running.</h2>
+          <p class="lede">These samples show workplace deployments, hands-on labs, and synthetic prototypes. Each one links to the technical details and the evidence behind it.</p>
+          <nav aria-label="Browse evidence by technology">
+            <ul class="tags">
+              <li><a href="#site-survey">Go · DNS · TCP · TLS</a></li>
+              <li><a href="#cot-edge-gateway">Go · gRPC · REST</a></li>
+              <li><a href="#mavlink-replay">C++20 · MAVLink</a></li>
+              <li><a href="#edge-readiness">Python</a></li>
+              <li><a href="#release-board">JavaScript · Node.js</a></li>
+              <li><a href="#aft-forge">React · TypeScript</a></li>
+              <li><a href="#infrastructure">TAK · Linux · Networking</a></li>
+              <li><a href="#superlab">Kubernetes · Zarf</a></li>
+            </ul>
+          </nav>
         </div>
         <div class="proof">
           <article class="card" id="local-ai">
@@ -93,8 +106,8 @@
               <ul class="tags" aria-label="Technologies"><li>Arch WSL</li><li>Ollama</li><li>GPU Inference</li><li>Open WebUI</li><li>Tailscale</li></ul>
             </div>
             <div>
-              <p><strong>The problem:</strong> Field teams need AI that knows their own manuals and procedures even when internet access or cloud tools aren’t allowed or available. I built a private AI environment that runs directly on a laptop’s graphics card inside Windows (using Linux under the hood), paired with a simple browser chat interface.</p>
-              <p><strong>Built to hand off, not rebuild:</strong> I packaged the AI engine, models (sized to fit the laptop’s graphics memory, up to 24B parameters), and job-specific assistants into a single transferable file. Instead of setting everything up from scratch on site, you copy the file, verify it, and run it on another compatible Windows machine. When a network is available, remote users can also securely reach the on-site AI machine over a private VPN.</p>
+              <p><strong>The problem:</strong> Field teams need access to useful AI tools when internet access or cloud services aren’t available. I built a private AI environment that runs locally on a compatible Windows laptop using WSL and its GPU, with Open WebUI providing a browser interface for the team.</p>
+              <p><strong>Built to hand off, not rebuild:</strong> I packaged the WSL environment, local models sized to the laptop’s GPU memory (up to 24B parameters), and job-specific tools for transfer to compatible Windows hardware. The receiving host’s drivers and the browser interface may need separate staging. When connectivity is available, Tailscale can provide private access to on-site inference.</p>
               <p><strong>Scope note:</strong> The public repository is a clean reference guide and test setup—not the original workplace image or private tools.</p>
               <ul class="evidence-links" aria-label="Local AI evidence"><li><a href="https://github.com/cec406/Projects/blob/main/local-ai-deployment/wsl-portability.md">Read the portability guide ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/local-ai-deployment">See the reference setup &amp; checks ↗</a></li></ul>
             </div>
@@ -109,7 +122,7 @@
             <div>
               <p><strong>What I built:</strong> Set up an on-site Linux server running TAK—a real-time mapping and situational awareness platform for phones and laptops—alongside internal team tools. Tied it directly into the site’s existing Starlink internet, Cisco router, firewall, and shared network storage.</p>
               <p><strong>Security decision:</strong> Rather than exposing internal tools to the open internet, I set up private, named VPN access with Tailscale so authorized devices could connect cleanly from anywhere. The public write-up explains the architecture and daily health checks without exposing live workplace settings.</p>
-              <ul class="evidence-links" aria-label="Infrastructure evidence"><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/architecture.md">Read the architecture write-up ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/operations.md">Review the operations checks ↗</a></li></ul>
+              <ul class="evidence-links" aria-label="Infrastructure evidence"><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/architecture.md">Read the architecture write-up ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/infrastructure-project/operations.md">Review suggested operations checks ↗</a></li></ul>
             </div>
           </article>
 
@@ -120,35 +133,48 @@
               <ul class="tags" aria-label="Technologies"><li>Kubernetes (K3s)</li><li>Zarf</li><li>Prometheus</li><li>Trivy</li><li>SBOM</li></ul>
             </div>
             <div>
-              <p><strong>Troubleshoot &amp; repair:</strong> An automated maintenance update locked up my single-node Kubernetes server, leaving 20 apps stuck waiting to start. Because I had built an independent status dashboard outside the cluster, I could still see what was happening, tracked the lockup to a safety rule blocking maintenance with nowhere else to move the apps, paused the stuck update, and brought everything back online. All six data volumes stayed intact and all four service checks returned healthy.</p>
-              <p><strong>Harden &amp; package:</strong> Rebuilt the dashboard image to eliminate 59 high-severity security findings (down to zero high or critical), generated a full software bill of materials, verified 29 automated tests, and bundled it into a ~20 MB offline installer package that deployed cleanly without pulling from the internet. Tested on an initialized lab rather than a brand-new disconnected server.</p>
-              <ul class="evidence-links" aria-label="Cluster recovery evidence"><li><a href="../projects/superlab/">Read the incident timeline and verification notes</a></li></ul>
+              <p><strong>Troubleshoot &amp; recover:</strong> In my single-node K3s lab, I investigated 20 pending pods and traced the problem to an automated drain blocked by a disruption budget. I paused the drain and restored scheduling. Six persistent-volume claims remained bound, and four configured HTTP checks returned 200; those checks did not prove data integrity or complete the pending OS reboot.</p>
+              <p><strong>Harden &amp; package:</strong> On the scan date, Trivy reported 59 HIGH findings in the original image and zero HIGH or CRITICAL findings in the rebuilt image. I generated an SBOM, ran 29 tests, and installed a roughly 20 MB Zarf package on an initialized, connected lab cluster. A fully isolated fresh-cluster installation remains untested.</p>
+              <ul class="evidence-links" aria-label="Cluster recovery evidence"><li><a href="../projects/superlab/">Read the incident timeline</a></li><li><a href="https://github.com/cec406/Projects/blob/main/superlab/docs/incident-kured-drain.md">Review diagnosis &amp; follow-up ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/superlab/docs/supply-chain.md">Inspect scan &amp; package evidence ↗</a></li></ul>
+            </div>
+          </article>
+
+          <article class="card" id="site-survey">
+            <div>
+              <p class="eyebrow">Field deployment · Go connectivity and handoff tool</p>
+              <h3>Site Survey · Go</h3>
+              <ul class="tags" aria-label="Technologies"><li>Go</li><li>DNS / TCP</li><li>HTTP / TLS</li><li>Concurrent checks</li><li>Redacted reports</li></ul>
+            </div>
+            <div>
+              <p><strong>The field question:</strong> Before deploying, which explicitly authorized dependencies can this machine actually reach—and which failures need the network or service owner’s attention?</p>
+              <p><strong>The tool:</strong> A Go CLI runs a bounded set of DNS, TCP, HTTP, and certificate checks from a reviewed plan. It distinguishes required failures from optional warnings and produces text, JSON, or a self-contained HTML handoff. The sample report uses synthetic loopback services; it is not a security audit or a guarantee of operational readiness.</p>
+              <ul class="evidence-links" aria-label="Site Survey evidence"><li><a href="../site-survey/example.html">View the synthetic handoff report ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/site-survey">Run the Go tool and tests ↗</a></li></ul>
             </div>
           </article>
 
           <article class="card" id="cot-edge-gateway">
             <div>
               <p class="eyebrow">Tactical integration lab · Go + gRPC + REST</p>
-              <h3>CoT Edge Gateway</h3>
+              <h3>CoT Edge Gateway <span>· Go</span></h3>
               <ul class="tags" aria-label="Technologies"><li>Go</li><li>gRPC / Protobuf</li><li>REST API</li><li>Cursor-on-Target XML</li><li>Store-and-forward</li></ul>
             </div>
             <div>
-              <p><strong>The integration problem:</strong> Edge relays need to accept Cursor-on-Target events over TCP or UDP, preserve them during upstream outages, and expose normalized state to adjacent services over both REST and gRPC.</p>
-              <p><strong>The lab:</strong> A synthetic Go integration sample with XML validation, TCP framing, duplicate detection, a durable queue, retry behavior, a diagnostic view, and measured test results. All coordinates and tracks are synthetic; this is not a certified ATAK integration or a field deployment.</p>
-              <ul class="evidence-links" aria-label="CoT Edge Gateway evidence"><li><a href="https://github.com/cec406/Projects/tree/main/cot-edge-gateway">Inspect the Go and gRPC source ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/cot-edge-gateway/reports/benchmark.json">Review the benchmark ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/cot-edge-gateway/README.md">Read the architecture and limits ↗</a></li></ul>
+              <p><strong>The integration problem:</strong> When a connection goes down, operators still need a way to capture and forward useful information. This lab explores how a Cursor-on-Target (CoT) adapter can accept events over TCP or UDP, queue them locally, and expose normalized data through REST and gRPC.</p>
+              <p><strong>The engineering:</strong> The Go prototype validates XML, handles TCP framing and duplicate events, persists a bounded queue, and retries delivery after an outage. It includes a diagnostic view, integration tests, and a measured parsing benchmark. The events and coordinates are synthetic; this is not a certified ATAK integration or a field deployment.</p>
+              <ul class="evidence-links" aria-label="CoT Edge Gateway evidence"><li><a href="https://github.com/cec406/Projects/tree/main/cot-edge-gateway">Inspect the Go and gRPC source ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/cot-edge-gateway/reports/benchmark.json">Review the XML parsing benchmark ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/cot-edge-gateway/README.md">Read the architecture and limits ↗</a></li></ul>
             </div>
           </article>
 
           <article class="card" id="mavlink-replay">
             <div>
               <p class="eyebrow">UAS diagnostics lab · C++20 binary parser</p>
-              <h3>MAVLink Telemetry Replay</h3>
+              <h3>MAVLink Telemetry Replay <span>· C++20</span></h3>
               <ul class="tags" aria-label="Technologies"><li>C++20</li><li>MAVLink v2</li><li>X.25 CRC</li><li>Stream framing</li><li>Benchmarks</li></ul>
             </div>
             <div>
               <p><strong>The diagnostic need:</strong> Field engineers need a way to inspect recorded UAS telemetry, investigate missing or corrupted frames, and test parser behavior without connecting to live flight hardware.</p>
-              <p><strong>The lab:</strong> A C++20 library and CLI that incrementally decodes a documented subset of MAVLink v2 across fragmented reads, validates CRCs, estimates sequence gaps, handles malformed input, and emits reports from synthetic captures. No physical UAS or flight hardware was tested.</p>
-              <ul class="evidence-links" aria-label="MAVLink Telemetry Replay evidence"><li><a href="https://github.com/cec406/Projects/tree/main/mavlink-replay">Inspect the C++ parser and tests ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/mavlink-replay/reports/benchmark.json">Review the benchmark ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/mavlink-replay/README.md">Read protocol scope and limits ↗</a></li></ul>
+              <p><strong>The engineering:</strong> A C++20 library and CLI incrementally decodes a documented subset of MAVLink v2 across fragmented reads, checks CRCs, estimates sequence gaps, and reports malformed input. Tests include synthetic captures and independently generated protocol vectors. No physical UAS or flight hardware was tested.</p>
+              <ul class="evidence-links" aria-label="MAVLink Telemetry Replay evidence"><li><a href="https://github.com/cec406/Projects/tree/main/mavlink-replay">Inspect the C++ parser and tests ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/mavlink-replay/reports/benchmark.json">Review the in-memory parser benchmark ↗</a></li><li><a href="https://github.com/cec406/Projects/blob/main/mavlink-replay/README.md">Read protocol scope and limits ↗</a></li></ul>
             </div>
           </article>
 
@@ -160,8 +186,8 @@
               <img class="preview" src="../assets/grizzworks-demo.webp" width="1228" height="614" loading="lazy" alt="GrizzWorks board with sample work orders across four statuses.">
             </div>
             <div>
-              <p><strong>End-to-end ownership:</strong> Built a complete shop-management app so technicians move jobs across a status board and live wall display while the office tracks quotes, parts inventory, and customer billing in one place—no double entry across spreadsheets. The same core engine powers both the public browser demo and the self-hosted office server.</p>
-              <p><strong>Built so the books stay honest:</strong> Finalizing an invoice automatically updates balances, accounting records, and parts on hand. Mistakes are fixed with an audit-safe reversal entry rather than silently editing past records. Automated tests verify the accounting math and end-to-end browser workflows.</p>
+              <p><strong>The workflow:</strong> I built a shop-management browser demo and self-hostable app that brings work orders, a wall display, quotes, inventory, and invoicing together. The same core engine powers the public demo and the local Node.js server.</p>
+              <p><strong>Data integrity:</strong> Posting an invoice updates receivables, journal entries, and linked inventory. Corrections use reversal entries rather than silently editing posted records. Automated tests exercise the accounting logic and browser workflows; the public demo uses fictional data.</p>
               <ul class="evidence-links" aria-label="GrizzWorks evidence"><li><a href="../dashboard/?demo=1#/workorders">Try the live demo board</a></li><li><a href="https://github.com/cec406/Projects/tree/main/grizzworks-engine">Read the engine and tests ↗</a></li><li><a href="https://github.com/cec406/applications/tree/main/dashboard">Review server &amp; setup docs ↗</a></li></ul>
             </div>
           </article>
@@ -174,28 +200,28 @@
         <div class="section-head">
           <p class="eyebrow">02 / Field capabilities</p>
           <h2 id="capabilities-heading">What I bring when the system has to work</h2>
-          <p class="lede">Most engineers know either the software or the hardware. I work across the whole chain—from cabling, radios, and satellite links up to servers, offline AI, and the person sitting at the screen.</p>
+          <p class="lede">I’m comfortable working across the stack—from cabling, radios, and satellite links to servers, software, and offline AI. Just as important, I listen to the people using the system, explain what I’m doing, and bring their feedback back into the solution.</p>
         </div>
         <div class="grid project-grid">
           <article class="card">
             <p class="eyebrow">01 · Stand up &amp; integrate</p>
             <h3>Turn raw hardware into a working system</h3>
-            <p>Set up Linux and Windows servers, virtual machines, containerized apps, field mapping services, and offline AI on whatever hardware is available—including over satellite or limited-bandwidth links.</p>
+            <p>Work with operators to understand their constraints, then integrate Linux and Windows systems, virtual machines, containers, field mapping services, and offline AI with the hardware and connectivity available.</p>
           </article>
           <article class="card">
             <p class="eyebrow">02 · Troubleshoot &amp; repair</p>
             <h3>Find the break anywhere in the stack</h3>
-            <p>Track down failures whether they’re in electronics, vehicle radio installs, network routing, stalled server updates, or messy data imports—and get the system running again without waiting on a help desk.</p>
+            <p>Trace issues across electronics, vehicle radio installations, network routing, server updates, and data imports. Communicate the tradeoffs, work with the team, and verify the fix in the operator’s workflow.</p>
           </article>
           <article class="card">
             <p class="eyebrow">03 · Harden &amp; verify</p>
             <h3>Deliver secure, repeatable rollouts</h3>
-            <p>Automate machine setup and patching, meet strict government security standards, scan and strip out software vulnerabilities, and verify every package before it goes live.</p>
+            <p>Automate setup and patching, work within government security requirements, assess vulnerabilities, and use repeatable checks to verify a release before handoff.</p>
           </article>
           <article class="card">
             <p class="eyebrow">04 · Train &amp; hand off</p>
             <h3>Leave operators confident in the field</h3>
-            <p>Trained <strong>200+ users and operators</strong> on supported systems, built hands-on training apps, and wrote plain-language guides so teams can run, update, and recover their own gear after handoff.</p>
+            <p>Trained <strong>200+ users and operators</strong> on supported systems, built hands-on training apps, and wrote plain-language guides. I want the people using a system to feel comfortable asking questions and confident running and recovering it after handoff.</p>
           </article>
         </div>
       </div>
@@ -217,39 +243,39 @@
           </article>
           <article class="card" id="systems-tools">
             <p class="eyebrow">Go · Local-first service and CLI</p>
-            <h3>Field Journal</h3>
+            <h3>Field Journal · Go</h3>
             <img class="preview" src="../assets/field-journal-demo.webp" width="1200" height="917" loading="lazy" alt="Field Journal dashboard showing six synthetic operations entries and a local entry form.">
             <p>A local operations journal with a CLI, embedded dashboard, REST API, and append-only event log. Repeat-safe event IDs, startup replay, and tests make the data-handling decisions inspectable.</p>
             <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/tree/main/field-journal">Go source, quick start &amp; tests ↗</a></li></ul>
           </article>
           <article class="card" id="stock-reconcile">
             <p class="eyebrow">C++20 · Offline inventory audit CLI</p>
-            <h3>Stock Reconcile</h3>
+            <h3>Stock Reconcile · C++20</h3>
             <p>A dependency-free C++ tool for reconciling opening stock with movement CSVs. It catches malformed rows, conflicting event IDs, negative balances, and low stock, producing deterministic reports for an operator or automated handoff check.</p>
             <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/tree/main/stock-reconcile">C++ source, fixtures &amp; tests ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/stock-reconcile/expected">Sample reports ↗</a></li></ul>
           </article>
           <article class="card" id="field-relay">
             <p class="eyebrow">Offline data relay · Simulated prototype</p>
             <h3>Field Relay</h3>
-            <p>Demonstrates how vehicles, robots, and sensors can keep collecting data when their connection drops, then sync up cleanly once back online without losing messages or saving duplicates. Tested through a simulated hub outage (27 queued messages survived a restart and recovered to 36 unique records; 55 automated tests; no physical radio hardware).</p>
+            <p>Explores how edge systems can queue observations through a connection outage and forward them when a hub returns. In a synthetic rehearsal, 27 queued messages survived a restart and recovery reached 36 unique records despite a repeated delivery. Includes 55 automated tests; no physical vehicles, sensors, or radio links were tested.</p>
             <ul class="evidence-links"><li><a href="../projects/#field-relay">See project scope</a></li></ul>
           </article>
           <article class="card" id="kubernetes">
             <p class="eyebrow">Offline software delivery · Reference lab</p>
             <h3>Disconnected Kubernetes &amp; Zarf</h3>
-            <p>Packaged a web app and everything it needs into a single offline bundle and deployed it on a disconnected lab cluster, with step-by-step checks confirming it launched without touching the public internet.</p>
+            <p>Packaged a sample web workload and image in Zarf for a disconnected K3s lab. An earlier isolated deployment had no attached transcript; a later disposable VM run captured staging, rollout, local-registry, and HTTP checks. The separate Flux example still needs offline mirrors.</p>
             <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/blob/main/k3s-airgap-gitops-platform/validation.md">Read validation notes ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/k3s-airgap-gitops-platform">Inspect package &amp; configs ↗</a></li></ul>
           </article>
           <article class="card" id="edge-readiness">
             <p class="eyebrow">Pre-flight check tool · Python CLI</p>
             <h3>Edge Deployment Readiness Kit</h3>
-            <p>When a remote site can’t just re-download a bad file, mistakes have to be caught before launch. This tool checks that every staged file matches the exact approved version and hardware type before an operator proceeds.</p>
+            <p>When a remote site can’t simply re-download a bad file, mistakes need to be caught before launch. This Python CLI checks the target architecture and staged files against an approved manifest before an operator proceeds.</p>
             <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/blob/main/edge-readiness/reports/blocked.json">See a blocked release ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/edge-readiness">Source, tests &amp; reports ↗</a></li></ul>
           </article>
           <article class="card" id="migration">
             <p class="eyebrow">Safe data migration · Verified lab rehearsal</p>
             <h3>GrizzWorks data importer</h3>
-            <p>Catches bad dates, missing customer links, and duplicate records in legacy spreadsheets before importing them into GrizzWorks. Produces a separate verified backup so original shop data is never overwritten, and prevents duplicate imports if run twice.</p>
+            <p>In a fictional lab rehearsal, this Python tool caught ambiguous dates, unresolved mappings, and duplicate IDs before creating a separate candidate backup. The disposable server verified four imports and a repeat preview proposed no new rows. Restoring a backup replaces the target database; this was not a customer cutover.</p>
             <ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/blob/main/grizzworks-migration/reports/lab-result.json">Read test result ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/grizzworks-migration">Tool, tests &amp; cutover plan ↗</a></li></ul>
           </article>
           <article class="card" id="shop-ops">
@@ -291,8 +317,8 @@
       <div class="wrap split">
         <div>
           <p class="eyebrow">04 / Direct contact</p>
-          <h2 id="contact-heading">Need an FDE who can ship code and run the field?</h2>
-          <p class="lede">I’m targeting Forward-Deployed Engineer roles in defense tech and mission-critical enterprise teams—embedding with operators, getting systems working under real-world constraints, and leaving teams trained to own them. Based in Montana (Mountain Time); ready to travel and deploy.</p>
+          <h2 id="contact-heading">Let’s talk about the mission and the people behind it.</h2>
+          <p class="lede">I’m looking for a Forward-Deployed Engineer role supporting warfighters and other mission-critical teams—working alongside users, building and integrating dependable systems, and helping teams sustain them in the field. I’d welcome a technical walkthrough or a conversation about what your operators need. Based in Montana (Mountain Time); ready to travel and deploy.</p>
         </div>
         <div class="card contact-card">
           <h3>Caleb E. Clark</h3>
