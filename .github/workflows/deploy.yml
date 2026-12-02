@@ -66,6 +66,13 @@ jobs:
       - name: Verify portfolio navigation and assets
         run: python3 .github/scripts/check-portfolio.py _site --built
 
+      - name: Check Release Board demo modules
+        run: |
+          for file in _site/release-board/*.js _site/release-board/shared/*.js; do
+            node --check "$file"
+          done
+          test -f _site/release-board/shared/domain.js
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

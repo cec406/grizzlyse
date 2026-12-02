@@ -13,7 +13,7 @@ PAGES = (
     "/", "/portfolio/", "/projects/", "/lab.html", "/solutions.html",
     "/range/", "/range/machine.html", "/csmath/", "/spanish/", "/russian/", "/zone/",
     "/dashboard/", "/dashboard/display.html", "/dashboard/public/display.html", "/MTMAdash/",
-    "/stationdemokratiya/", "/stationdemokratiya/station-demokratiya.html", "/incident.html",
+    "/release-board/", "/stationdemokratiya/", "/stationdemokratiya/station-demokratiya.html", "/incident.html",
 )
 
 
