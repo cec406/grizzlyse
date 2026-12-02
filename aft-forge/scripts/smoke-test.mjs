@@ -1,6 +1,6 @@
 ﻿// Headless smoke test: boots the built bundle in jsdom and checks the first-run
-// flow, rolling-mode plan behavior, and that nothing personal (255A, seeded
-// scores) ships in the hosted build.
+// flow, rolling-mode plan behavior, and that test profile data is not baked
+// into the hosted build.
 // Requires: npm i --no-save jsdom
 import { readFileSync } from 'node:fs'
 import { JSDOM } from 'jsdom'
@@ -136,8 +136,8 @@ const record = (label, ok) => checks.push([label, ok])
   const { out, dom } = await boot({
     storage: {
       // A pre-versioning roster plus stale personal profiles — must be discarded.
-      'forge.roster.v1': JSON.stringify({ activeId: 'old', members: [{ id: 'old', name: 'Old Operator', mos: '255A', updatedAt: '2025-01-01' }] }),
-      'forge.profile.v2.old': JSON.stringify({ ...profile, mos: '255A', name: 'Old Operator' }),
+      'forge.roster.v1': JSON.stringify({ activeId: 'old', members: [{ id: 'old', name: 'Old Operator', mos: 'TEST_OLD_MOS', updatedAt: '2025-01-01' }] }),
+      'forge.profile.v2.old': JSON.stringify({ ...profile, mos: 'TEST_OLD_MOS', name: 'Old Operator' }),
       'forge.profile.v1': JSON.stringify({ name: 'Ancient', age: 99 }),
     },
     waitFor: 500,
@@ -151,9 +151,9 @@ const record = (label, ok) => checks.push([label, ok])
 // 4. Hosted-build content scan: no personal data baked into the bundle
 // (Note: "18:14" legitimately exists inside the official run scoring table,
 // so it cannot be used as a personal-data marker.)
-record('bundle has no 255A', !/255A/.test(bundle))
-record('bundle has no mos default', !/"mos":"255A"/.test(bundle) && !/mos:\s*'255A'/.test(bundle))
-record('css has no 255A', !/255A/.test(css))
+record('bundle has no stale test profile', !bundle.includes('TEST_OLD_MOS'))
+record('bundle has no stale test profile default', !/"mos":"TEST_OLD_MOS"/.test(bundle) && !/mos:\s*'TEST_OLD_MOS'/.test(bundle))
+record('css has no stale test profile', !css.includes('TEST_OLD_MOS'))
 
 let failed = 0
 for (const [label, ok] of checks) {

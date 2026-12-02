@@ -68,7 +68,7 @@ Each test run and each fix is recorded here. Format: date/time + what was run + 
     PASS, unit tests 28/28 PASS, browser E2E PASS.
 
 ## Spanish port (English → Spanish, zero to C1)
-- 2026-10-12: Cloned the framework-free architecture to `/home/cclark/projects/spanish`
+- 2026-10-12: Cloned the framework-free architecture to `projects/spanish`
   and rewrote it for Spanish. Highlights:
   - Rebranded schema/code (`ru`→`es`, `titleRu`→`titleEs`, `Russian`/`Cyrillic`→Spanish),
     brand **SpanishPod**, nav localized (Inicio, Alfabeto, Curso, Práct., Repaso, Lectura,

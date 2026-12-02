@@ -55,7 +55,7 @@
           </div>
         </div>
         <aside class="hero-feature" aria-labelledby="hero-feature-heading">
-          <div class="hero-feature-top"><span>PROJECT SPOTLIGHT</span><span>01 / 02</span></div>
+          <div class="hero-feature-top"><span>PROJECT SPOTLIGHT</span><span>FICTIONAL DEMO DATA</span></div>
           <img src="../assets/grizzworks-demo.webp" width="1228" height="614" alt="GrizzWorks work-order board with fictional sample jobs.">
           <div class="hero-feature-copy">
             <p class="eyebrow">Built for the people doing the work</p>
@@ -102,13 +102,13 @@
             <div>
               <p class="eyebrow">Applied AI · Portable laptop setup</p>
               <h3>Private, offline AI packaged to travel with the team</h3>
-              <ul class="tags" aria-label="Technologies"><li>Arch WSL</li><li>Ollama</li><li>GPU Inference</li><li>Open WebUI</li><li>Tailscale</li></ul>
-              <figure class="project-visual"><img src="../assets/portable-ai-diagram.svg" width="720" height="405" loading="lazy" alt="Conceptual diagram showing a browser interface, local AI model, and task-specific tools on a portable computer."><figcaption>Conceptual view of the portable AI workspace</figcaption></figure>
+              <ul class="tags" aria-label="Technologies"><li>Arch WSL</li><li>Ollama</li><li>Docker</li><li>Open WebUI</li><li>CPU / GPU monitoring</li><li>Tailscale</li></ul>
+              <figure class="project-visual"><img src="../assets/portable-ai-diagram.svg" width="720" height="405" loading="lazy" alt="Conceptual diagram showing a browser interface, local AI model, task-specific tools, and CPU and GPU monitoring on a portable computer."><figcaption>Conceptual view of the portable AI workspace</figcaption></figure>
             </div>
             <div>
-              <p><strong>The problem:</strong> People need useful AI tools even when internet access isn’t available. Local AI can run on compatible laptops with the right hardware and software; it isn’t limited to Windows. For this build, I used an Arch Linux environment running through WSL on a Windows laptop, with a browser interface for the people using it.</p>
-              <p><strong>Built to hand off:</strong> I packaged the Linux environment, AI models, and job-specific tools for transfer to another compatible Windows computer using WSL, instead of rebuilding it from scratch. The receiving computer’s drivers and browser interface may need separate setup. A native Linux setup would need its own installation and validation. When a network is available, users can also connect privately to an on-site AI system.</p>
-              <p><strong>Scope note:</strong> The public repository is a reference guide and test setup. It doesn’t include the original system image or private tools.</p>
+              <p><strong>The build:</strong> I ran local AI models and job-specific tools in an Arch Linux environment on WSL. A Docker container running Open WebUI gave users a browser-based interface, and dashboards let me monitor CPU and GPU usage while the AI was running. The models could run locally without relying on an internet connection.</p>
+              <p><strong>Built to hand off:</strong> I packaged the Linux environment, models, and tools for reinstallation on compatible hardware instead of rebuilding everything from scratch. Drivers and container resources outside the WSL export may need to be staged separately. Local AI isn’t limited to Windows; this particular package used WSL, and a native Linux setup would need its own installation and validation. When a network is available, users can also connect privately to the on-site AI system.</p>
+              <p><strong>Scope note:</strong> The public repository is a reference guide and test setup using synthetic examples. It doesn’t include the original system image or private tools.</p>
               <ul class="evidence-links" aria-label="Local AI evidence"><li><a href="https://github.com/cec406/Projects/blob/main/local-ai-deployment/wsl-portability.md">Read the portability guide ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/local-ai-deployment">See the reference setup &amp; checks ↗</a></li></ul>
             </div>
           </article>

@@ -6,9 +6,9 @@ This repository is the source for [grizzlyse.com](https://grizzlyse.com/), inclu
 
 | Start here | What you’ll find | Source |
 | --- | --- | --- |
-| [Recruiter portfolio](https://grizzlyse.com/portfolio/) | Security experience and tools, plus case studies in portable local AI, workplace TAK and VPN integration, Kubernetes recovery, synthetic Go CoT/gRPC and C++ MAVLink labs, and operator software. | [`portfolio/`](portfolio/) |
+| [Recruiter portfolio](https://grizzlyse.com/portfolio/) | Forward-deployed engineering work: portable local AI, workplace systems integration, Kubernetes recovery, operator software, and synthetic Go and C++ labs, supported by cybersecurity experience. | [`portfolio/`](portfolio/) |
 | [Project catalog](https://grizzlyse.com/projects/) | Demos, runbooks, and project links organized by topic. | [`projects/`](projects/) |
-| [Engineering Lab](https://grizzlyse.com/lab.html) | Lab hardware, private access notes, and interactive browser tools. | [`lab.html`](lab.html) |
+| [Engineering Lab](https://grizzlyse.com/lab.html) | Lab builds, private access notes, and interactive browser tools. | [`lab.html`](lab.html) |
 | [GrizzWorks demo](https://grizzlyse.com/dashboard/?demo=1#/workorders) | Browser-only shop software with fictional data. The [separate application repository](https://github.com/cec406/applications/tree/main/dashboard) holds the Node server and packaging. | [`dashboard/`](dashboard/) |
 | [Release Board demo](https://grizzlyse.com/release-board/?demo=1) | Browser-only deployment handoff board with fictional releases. The Node.js server, REST API, shared logic, and tests live in the evidence index. | [`release-board/`](release-board/) · [`Projects/release-board/`](https://github.com/cec406/Projects/tree/main/release-board) |
 | [Grizzly Range](https://grizzlyse.com/range/) | Browser desktop and progress adapters for five synthetic training apps. | [`range/`](range/) |
@@ -29,6 +29,8 @@ This repository is the source for [grizzlyse.com](https://grizzlyse.com/), inclu
 | [ZONE PDA](https://grizzlyse.com/zone/) | Story-driven Russian language game. | [`zone/`](zone/) |
 | [Station Demokratiya](https://grizzlyse.com/stationdemokratiya/) | Russian and Spanish vocabulary typing game. | [`stationdemokratiya/`](stationdemokratiya/) |
 | [AFT Forge](https://grizzlyse.com/aft-forge/) | Local-first fitness planner built with React and TypeScript. | [`aft-forge/`](aft-forge/) |
+
+The original portable AI build used Arch Linux on Windows Subsystem for Linux (WSL), Ollama, and Docker-hosted Open WebUI, with CPU and GPU monitoring dashboards. It was packaged for reinstallation on compatible hardware; drivers and Docker assets outside the WSL export may require separate staging. The [public reference setup](https://github.com/cec406/Projects/tree/main/local-ai-deployment) uses synthetic examples and is not the original system image or private tools.
 
 Range scenarios are simulations, not live networks or investigations. Real security testing requires authorization and an agreed scope. The site primarily uses HTML, CSS, and JavaScript; the Engineering Lab also uses PyScript for its Python tools. Some apps save progress or demo data in the browser.
 
