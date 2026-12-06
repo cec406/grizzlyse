@@ -10,7 +10,8 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 SITE = "https://grizzlyse.com"
 PAGES = (
-    "/", "/portfolio/", "/projects/", "/projects/superlab/", "/lab.html", "/solutions.html",
+    "/", "/portfolio/", "/portfolio/fde/", "/portfolio/platform/", "/portfolio/cyber/",
+    "/projects/", "/projects/superlab/", "/lab.html", "/solutions.html",
     "/range/", "/range/machine.html", "/csmath/", "/spanish/", "/russian/", "/zone/",
     "/dashboard/", "/dashboard/display.html", "/dashboard/public/display.html", "/MTMAdash/",
     "/release-board/", "/site-survey/example.html", "/stationdemokratiya/", "/stationdemokratiya/station-demokratiya.html", "/incident.html",

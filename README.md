@@ -6,7 +6,7 @@ This repository is the source for [grizzlyse.com](https://grizzlyse.com/), inclu
 
 | Start here | What you’ll find | Source |
 | --- | --- | --- |
-| [Recruiter portfolio](https://grizzlyse.com/portfolio/) | Forward-deployed engineering work: portable local AI, workplace systems integration, Kubernetes recovery, operator software, and synthetic Go and C++ labs, supported by cybersecurity experience. | [`portfolio/`](portfolio/) |
+| [Recruiter portfolio](https://grizzlyse.com/portfolio/) | A short overview with shareable tracks for [Forward-Deployed Engineering](https://grizzlyse.com/portfolio/fde/), [Platform / DevSecOps](https://grizzlyse.com/portfolio/platform/), and [Cybersecurity / ISSO](https://grizzlyse.com/portfolio/cyber/). | [`portfolio/`](portfolio/) |
 | [Project catalog](https://grizzlyse.com/projects/) | Demos, runbooks, and project links organized by topic. | [`projects/`](projects/) |
 | [Engineering Lab](https://grizzlyse.com/lab.html) | Lab builds, private access notes, and interactive browser tools. | [`lab.html`](lab.html) |
 | [GrizzWorks demo](https://grizzlyse.com/dashboard/?demo=1#/workorders) | Browser-only shop software with fictional data. The [separate application repository](https://github.com/cec406/applications/tree/main/dashboard) holds the Node server and packaging. | [`dashboard/`](dashboard/) |

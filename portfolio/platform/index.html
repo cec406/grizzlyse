@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101922">
+  <title>Platform Engineering &amp; DevSecOps | Caleb Clark</title>
+  <meta name="description" content="Caleb Clark’s platform work: Proxmox and Terraform, Kubernetes incident recovery, and disconnected software delivery.">
+  <link rel="canonical" href="https://grizzlyse.com/portfolio/platform/">
+  <link rel="icon" href="../../assets/grizzly-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/field.css">
+  <link rel="stylesheet" href="../../assets/portfolio.css">
+</head>
+<body class="portfolio role-page tone-platform">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">&gt;_</span><span>Caleb Clark<small>Engineering portfolio</small></span></a>
+    <nav class="site-nav" aria-label="Portfolio tracks"><a href="../fde/">Field</a><a href="./" aria-current="page">Platform</a><a href="../cyber/">Cybersecurity</a><a class="nav-primary" href="../#contact">Contact</a></nav>
+  </div></header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="role-title"><div class="wrap intro-layout">
+      <div>
+        <p class="eyebrow"><a href="../#work">All tracks</a> / 02</p>
+        <h1 id="role-title">Platform Engineering &amp; DevSecOps</h1>
+        <p class="lede">I automate provisioning, imaging, and patching across Linux and Windows, and build release and recovery paths for on-premises systems with limited connectivity.</p>
+      </div>
+      <aside class="snapshot role-snapshot" aria-label="Platform experience"><p class="metric">900+</p><p>devices managed across a statewide fleet, including imaging, patching, and asset tracking.</p></aside>
+    </div></section>
+
+    <section class="role-content" aria-labelledby="samples-title"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">Selected work</p><h2 id="samples-title">Provision, ship, recover</h2></div>
+      <div class="sample-grid">
+        <article class="sample-card lead-sample" id="proxmox-terraform">
+          <div><p class="eyebrow">Homelab deployment · Public reconstruction</p><h3>Proxmox VM fleet with Terraform</h3><p class="stack">Terraform · Proxmox VE API · VS Code · Gitea</p></div>
+          <div><p>I provisioned dozens of homelab VMs from the VS Code terminal through the Proxmox API and versioned the code in self-hosted Gitea. The public reconstruction plans 24 VMs and passed eight mock tests. It includes real provisioning code and a one-guest runbook, but the reconstruction did not create live VMs.</p>
+          <a class="sample-link" href="https://github.com/cec406/Projects/tree/main/proxmox-terraform-lab">Inspect Terraform and the runbook ↗</a></div>
+        </article>
+        <article class="sample-card" id="superlab">
+          <p class="eyebrow">Private lab · Incident recovery</p><h3>Recovering a stalled K3s cluster</h3>
+          <p>I traced unscheduled workloads to a blocked maintenance drain and restored scheduling. A Trivy rescan of the rebuilt console image went from 59 high-severity findings to zero high or critical findings.</p>
+          <a class="sample-link" href="../../projects/superlab/">Read the incident timeline →</a>
+        </article>
+        <article class="sample-card" id="kubernetes">
+          <p class="eyebrow">Lab · Disconnected release</p><h3>Shipping a workload without internet</h3>
+          <p>I deployed a sample workload to an isolated K3s node from a staged Zarf package and verified the local registry rollout and HTTP response. The separate Flux example wasn’t part of that test.</p>
+          <a class="sample-link" href="https://github.com/cec406/Projects/blob/main/k3s-airgap-gitops-platform/validation.md">Read what was verified ↗</a>
+        </article>
+      </div>
+      <div class="browse-strip"><p>More delivery work</p><ul class="evidence-links"><li><a href="https://github.com/cec406/Projects/tree/main/container-delivery">Container release reference ↗</a></li><li><a href="https://github.com/cec406/Projects/tree/main/edge-readiness">Edge preflight checks ↗</a></li></ul></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap foot"><p>Caleb Clark · Platform Engineering &amp; DevSecOps</p><nav aria-label="Footer navigation"><a href="../../projects/">Full project catalog</a><a href="../#contact">Contact Caleb</a></nav></div></footer>
+</body>
+</html>

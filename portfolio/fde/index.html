@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101922">
+  <title>Forward-Deployed Engineering | Caleb Clark</title>
+  <meta name="description" content="Caleb Clark’s field integration work: workplace TAK on Ubuntu, site readiness checks, and operator-facing software.">
+  <link rel="canonical" href="https://grizzlyse.com/portfolio/fde/">
+  <link rel="icon" href="../../assets/grizzly-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/field.css">
+  <link rel="stylesheet" href="../../assets/portfolio.css">
+</head>
+<body class="portfolio role-page tone-field">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">&gt;_</span><span>Caleb Clark<small>Engineering portfolio</small></span></a>
+    <nav class="site-nav" aria-label="Portfolio tracks"><a href="./" aria-current="page">Field</a><a href="../platform/">Platform</a><a href="../cyber/">Cybersecurity</a><a class="nav-primary" href="../#contact">Contact</a></nav>
+  </div></header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="role-title"><div class="wrap intro-layout">
+      <div>
+        <p class="eyebrow"><a href="../#work">All tracks</a> / 01</p>
+        <h1 id="role-title">Forward-Deployed Engineering</h1>
+        <p class="lede">I work with operators to get systems running on site, even when the network is unreliable. I troubleshoot from hardware and RF through IP and Linux services, then write the guide the next technician can use.</p>
+      </div>
+      <aside class="snapshot role-snapshot" aria-label="Field experience"><p class="metric">50+</p><p>users and technicians trained on remote connectivity, secure setup, and maintenance.</p></aside>
+    </div></section>
+
+    <section class="role-content" aria-labelledby="samples-title"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">Selected work</p><h2 id="samples-title">Integrate, verify, hand off</h2></div>
+      <div class="sample-grid">
+        <article class="sample-card lead-sample" id="infrastructure">
+          <div><p class="eyebrow">Workplace deployment</p><h3>Field mapping and private access</h3><p class="stack">TAK · Ubuntu · Starlink · Cisco · Tailscale</p></div>
+          <div><p>I ran TAK on an on-site Ubuntu server for ATAK and WinTAK users, integrating satellite backhaul, Cisco networking, shared storage, and private remote access. Tailscale and an MFA-protected tunnel offered separate access paths, not automatic failover. The public write-up omits live settings.</p>
+          <a class="sample-link" href="https://github.com/cec406/Projects/blob/main/infrastructure-project/architecture.md">Read the architecture ↗</a></div>
+        </article>
+        <article class="sample-card" id="site-survey">
+          <p class="eyebrow">Deployment-readiness tool · Synthetic example</p><h3>Site Survey</h3>
+          <p>I built a Go CLI that checks known DNS, TCP, HTTP, and TLS dependencies before rollout and produces a redacted handoff report.</p>
+          <a class="sample-link" href="../../site-survey/example.html">See the sample handoff →</a>
+        </article>
+        <article class="sample-card" id="grizzworks">
+          <p class="eyebrow">Operator software · Browser demo</p><h3>GrizzWorks</h3>
+          <p>A self-hosted shop app that connects work orders, inventory, and invoicing. The browser demo lets you try the workflow with fictional jobs.</p>
+          <a class="sample-link" href="../../dashboard/?demo=1#/workorders">Try the work-order board →</a>
+        </article>
+      </div>
+      <div class="browse-strip"><p>More field work</p><ul class="evidence-links"><li id="cot-edge-gateway"><a href="https://github.com/cec406/Projects/tree/main/cot-edge-gateway">CoT store-and-forward prototype ↗</a></li><li id="local-ai"><a href="https://github.com/cec406/Projects/blob/main/local-ai-deployment/wsl-portability.md">Portable local AI runbook ↗</a></li></ul></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap foot"><p>Caleb Clark · Forward-Deployed Engineering</p><nav aria-label="Footer navigation"><a href="../../projects/">Full project catalog</a><a href="../#contact">Contact Caleb</a></nav></div></footer>
+</body>
+</html>
