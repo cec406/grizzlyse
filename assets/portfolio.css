@@ -85,7 +85,15 @@ strong { color: var(--text); }
 .project-card .summary { margin-top: 13px; color: #c5d1ca; }
 .project-card .summary strong { color: var(--accent); }
 .project-card .stack { margin-top: 16px; color: var(--muted); font: .77rem/1.65 var(--mono); }
-.project-visual { display: block; width: 100%; height: auto; margin-top: 18px; border: 1px solid var(--line); border-radius: 5px; background: var(--ink); }
+.project-visual { display: block; width: 100%; height: auto; margin-top: 18px; border: 1px solid var(--line-strong); border-radius: 5px; background: var(--ink); }
+.card-shot { display: block; width: 100%; height: auto; margin-top: 16px; border: 1px solid var(--line-strong); border-radius: 5px; background: var(--ink); }
+.edge-strip { border-bottom: 1px solid var(--line); background: var(--surface); }
+.edge-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.edge-item { padding: 26px 26px 26px 0; }
+.edge-item + .edge-item { border-left: 1px solid var(--line); padding-left: 26px; }
+.edge-item .kicker { font-size: .68rem; color: var(--cyan); }
+.edge-item h2 { margin-top: 8px; font-size: 1.15rem; letter-spacing: -.015em; }
+.edge-item p { margin-top: 8px; color: var(--muted); font-size: .9rem; line-height: 1.58; }
 .project-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: auto; padding-top: 20px; }
 .project-links a { display: inline-block; padding-block: 4px; font-weight: 750; font-size: .9rem; }
 .status { display: inline-flex; width: fit-content; margin-top: 17px; border: 1px solid var(--line-strong); border-radius: 3px; padding: 3px 7px; color: var(--muted); font: 650 .65rem var(--mono); letter-spacing: .05em; text-transform: uppercase; }
@@ -141,6 +149,9 @@ strong { color: var(--text); }
 @media (max-width: 980px) {
   .hero-grid { grid-template-columns: 1fr; }
   .proof-panel { max-width: 620px; }
+  .edge-grid { grid-template-columns: 1fr; }
+  .edge-item { padding: 20px 0; }
+  .edge-item + .edge-item { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
   .fact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .track-grid { grid-template-columns: 1fr; }
   .track-card .track-proof { margin-top: 8px; }
