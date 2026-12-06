@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101922">
   <title>Forward-Deployed Engineering | Caleb Clark</title>
-  <meta name="description" content="Caleb Clark’s field integration work: workplace TAK on Ubuntu, site readiness checks, and operator-facing software.">
+  <meta name="description" content="Caleb Clark’s field engineering work: tactical TAK deployments, satellite and network integration, site readiness checks, and operator handoff.">
   <link rel="canonical" href="https://grizzlyse.com/portfolio/fde/">
   <link rel="icon" href="../../assets/grizzly-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/field.css">
@@ -22,31 +22,76 @@
       <div>
         <p class="eyebrow"><a href="../#work">All tracks</a> / 01</p>
         <h1 id="role-title">Forward-Deployed Engineering</h1>
-        <p class="lede">I work with operators to get systems running on site, even when the network is unreliable. I troubleshoot from hardware and RF through IP and Linux services, then write the guide the next technician can use.</p>
+        <p class="lede">I deploy tactical and field systems where the network is unreliable and the user is standing next to the rack. That work runs from antenna and RF troubleshooting through Linux services, private access, and the operator handoff.</p>
       </div>
       <aside class="snapshot role-snapshot" aria-label="Field experience"><p class="metric">50+</p><p>users and technicians trained on remote connectivity, secure setup, and maintenance.</p></aside>
     </div></section>
 
+    <section class="role-content" aria-labelledby="history-title"><div class="wrap">
+      <div class="section-head"><p class="eyebrow">Field history</p><h2 id="history-title">More than a lab build</h2><p class="lede">I have supported unit customers since 2015 across maintenance, electronics, SATCOM, systems administration, and cyber operations. I can work the hardware, the RF link, the IP path, and the software on top.</p></div>
+      <ol class="timeline">
+        <li><span class="when">2018–2020 · Electronics Technician Repair Supervisor</span><h3>Component-level repair and RF diagnostics</h3><p>Led up to 12 technicians on communications and electronics maintenance; diagnosed radio and RF faults down to the component level.</p></li>
+        <li><span class="when">2020–2026 · Systems Administrator</span><h3>VSAT, field networks, and tactical services</h3><p>Sustained remote VSAT sites through antenna alignment, RF diagnostics, component repair, and network troubleshooting. Built the workplace TAK environment and supported wide-area networking across routers, switches, NAT, and virtual machines.</p></li>
+        <li><span class="when">Field exercise</span><h3>Restored connectivity under pressure</h3><p>Helped restore connectivity to higher headquarters after a communications failure, then wrote the standardized statewide setup and troubleshooting guides other technicians use.</p></li>
+        <li><span class="when">2025–Present · Data Operations Warrant Officer</span><h3>Translate operator needs into technical plans</h3><p>Advise brigade leaders on systems integration and data operations; coordinate software updates and write execution guides for IT and signal teams.</p></li>
+      </ol>
+    </div></section>
+
     <section class="role-content" aria-labelledby="samples-title"><div class="wrap">
-      <div class="section-head"><p class="eyebrow">Selected work</p><h2 id="samples-title">Integrate, verify, hand off</h2></div>
+      <div class="section-head"><p class="eyebrow">Selected work</p><h2 id="samples-title">Integrate, verify, hand off</h2><p class="lede">A mix of workplace deployment, field-ready tools, and synthetic prototypes. Each sample says what was real and what was tested.</p></div>
       <div class="sample-grid">
         <article class="sample-card lead-sample" id="infrastructure">
           <div><p class="eyebrow">Workplace deployment</p><h3>Field mapping and private access</h3><p class="stack">TAK · Ubuntu · Starlink · Cisco · Tailscale</p></div>
-          <div><p>I ran TAK on an on-site Ubuntu server for ATAK and WinTAK users, integrating satellite backhaul, Cisco networking, shared storage, and private remote access. Tailscale and an MFA-protected tunnel offered separate access paths, not automatic failover. The public write-up omits live settings.</p>
+          <div><p>I ran TAK on an on-site Ubuntu server for ATAK and WinTAK users, integrating satellite backhaul, Cisco networking, shared storage, and private remote access. Tailscale and an MFA-protected tunnel offered separate access paths, not automatic failover. The public write-up omits live settings and data.</p>
           <a class="sample-link" href="https://github.com/cec406/Projects/blob/main/infrastructure-project/architecture.md">Read the architecture ↗</a></div>
         </article>
         <article class="sample-card" id="site-survey">
           <p class="eyebrow">Deployment-readiness tool · Synthetic example</p><h3>Site Survey</h3>
-          <p>I built a Go CLI that checks known DNS, TCP, HTTP, and TLS dependencies before rollout and produces a redacted handoff report.</p>
+          <p>I built a Go CLI that checks known DNS, TCP, HTTP, and TLS dependencies before rollout and produces a redacted handoff report for the operator and service owners.</p>
           <a class="sample-link" href="../../site-survey/example.html">See the sample handoff →</a>
+        </article>
+        <article class="sample-card" id="cot-edge-gateway">
+          <p class="eyebrow">Edge integration lab · Go</p><h3>CoT Edge Gateway</h3>
+          <p>A store-and-forward service for Cursor-on-Target traffic: validates incoming messages, keeps a durable local queue through an outage, and retries delivery. Synthetic data; not a certified ATAK integration.</p>
+          <a class="sample-link" href="https://github.com/cec406/Projects/tree/main/cot-edge-gateway">Inspect the Go and gRPC source ↗</a>
+        </article>
+        <article class="sample-card" id="mavlink-replay">
+          <p class="eyebrow">UAS diagnostics lab · C++20</p><h3>MAVLink Telemetry Replay</h3>
+          <p>A dependency-free parser that reads recorded MAVLink v2 streams, validates CRC, handles fragmented reads, and reports sequence gaps. Tested on synthetic captures, not flight hardware.</p>
+          <a class="sample-link" href="https://github.com/cec406/Projects/tree/main/mavlink-replay">Review the parser and fixtures ↗</a>
+        </article>
+        <article class="sample-card" id="field-relay">
+          <p class="eyebrow">Offline data relay · Python prototype</p><h3>Field Relay</h3>
+          <p>Three durable queues hold telemetry during a hub outage and flush with idempotent event IDs. A local rehearsal recovered 27 queued observations after reopening the edge databases; 55 tests pass.</p>
+          <a class="sample-link" href="../../projects/#field-relay">Read the scope and rehearsal →</a>
         </article>
         <article class="sample-card" id="grizzworks">
           <p class="eyebrow">Operator software · Browser demo</p><h3>GrizzWorks</h3>
           <p>A self-hosted shop app that connects work orders, inventory, and invoicing. The browser demo lets you try the workflow with fictional jobs.</p>
           <a class="sample-link" href="../../dashboard/?demo=1#/workorders">Try the work-order board →</a>
         </article>
+        <article class="sample-card" id="fleet">
+          <p class="eyebrow">Statewide fleet · Workplace operations</p><h3>900+ devices, field-ready</h3>
+          <p>Managed imaging, patching, configuration, and lifecycle decisions across a statewide fleet. Replaced manual builds with FOG PXE, MECM, MDT, and WSUS, and wrote the setup guides technicians used at remote sites.</p>
+          <a class="sample-link" href="https://github.com/cec406/Projects/tree/main/infrastructure-project">See the public operations notes ↗</a>
+        </article>
       </div>
-      <div class="browse-strip"><p>More field work</p><ul class="evidence-links"><li id="cot-edge-gateway"><a href="https://github.com/cec406/Projects/tree/main/cot-edge-gateway">CoT store-and-forward prototype ↗</a></li><li id="local-ai"><a href="https://github.com/cec406/Projects/blob/main/local-ai-deployment/wsl-portability.md">Portable local AI runbook ↗</a></li></ul></div>
+    </div></section>
+
+    <section class="role-content" aria-labelledby="toolbox-title"><div class="wrap split-section">
+      <div>
+        <p class="eyebrow">Working set</p>
+        <h2 id="toolbox-title">Field toolkit</h2>
+        <p>Hardware and RF through Linux services and the software operators touch.</p>
+        <ul class="toolbox" aria-label="Field technologies"><li>FreeTAKServer</li><li>ATAK / WinTAK</li><li>SATCOM / VSAT</li><li>Starlink</li><li>Cisco IOS</li><li>Linux</li><li>Windows Server</li><li>Docker</li><li>Tailscale</li><li>Cloudflare Tunnel</li><li>Wireshark</li><li>RF diagnostics</li><li>Component repair</li><li>FOG PXE</li><li>Python / PowerShell / Bash</li></ul>
+      </div>
+      <div>
+        <p class="eyebrow">Also in the lab</p>
+        <h2>Field-adjacent builds</h2>
+        <p id="local-ai"><a href="https://github.com/cec406/Projects/blob/main/local-ai-deployment/wsl-portability.md">Portable local AI</a> packaged for offline laptops with Ollama and Open WebUI.</p>
+        <p><a href="../../MTMAdash/">Shop Ops</a> for equipment intake, scheduling, and a wall display on a local network.</p>
+        <p><a href="../../site-survey/example.html">Site Survey</a> and <a href="https://github.com/cec406/Projects/tree/main/cot-edge-gateway">CoT Edge Gateway</a> focus on the moment before and after a field link drops.</p>
+      </div>
     </div></section>
   </main>
   <footer class="site-footer"><div class="wrap foot"><p>Caleb Clark · Forward-Deployed Engineering</p><nav aria-label="Footer navigation"><a href="../../projects/">Full project catalog</a><a href="../#contact">Contact Caleb</a></nav></div></footer>
