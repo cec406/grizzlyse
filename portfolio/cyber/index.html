@@ -3,97 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101922">
-  <title>Cybersecurity &amp; ISSO | Caleb Clark</title>
-  <meta name="description" content="Caleb Clark’s security experience: RMF authorization support, control implementation, hardening, defensive tools, and incident response.">
+  <meta name="theme-color" content="#0a100f">
+  <title>Cybersecurity, ISSO &amp; DFIR | Caleb Clark</title>
+  <meta name="description" content="Caleb Clark’s cybersecurity work: RMF and ATO support, NIST 800-53, STIG hardening, vulnerability management, custom assessment tools, and DFIR.">
   <link rel="canonical" href="https://grizzlyse.com/portfolio/cyber/">
   <link rel="icon" href="../../assets/grizzly-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/field.css">
   <link rel="stylesheet" href="../../assets/portfolio.css">
 </head>
-<body class="portfolio role-page tone-security">
+<body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header"><div class="wrap">
-    <a class="brand" href="../"><span class="mark" aria-hidden="true">&gt;_</span><span>Caleb Clark<small>Engineering portfolio</small></span></a>
-    <nav class="site-nav" aria-label="Portfolio tracks"><a href="../fde/">Field</a><a href="../platform/">Platform</a><a href="./" aria-current="page">Cybersecurity</a><a class="nav-primary" href="../#contact">Contact</a></nav>
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">CC</span><span>Caleb Clark<small>Engineering portfolio</small></span></a>
+    <nav class="site-nav" aria-label="Role tracks"><a href="../fde/">Field / FDE</a><a href="../platform/">Platform</a><a href="./" aria-current="page">Cybersecurity</a><a class="nav-cta" href="../#contact">Contact</a></nav>
   </div></header>
+
   <main id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="role-title"><div class="wrap intro-layout">
-      <div>
-        <p class="eyebrow"><a href="../#work">All tracks</a> / 03</p>
-        <h1 id="role-title">Cybersecurity &amp; ISSO</h1>
-        <p class="lede">I bring a systems administrator’s perspective to security: implement the controls, verify what changed, and give system owners evidence they can act on. I have also done authorized assessment work and built the tools for it.</p>
+    <section class="hero hero-compact"><div class="wrap hero-grid">
+      <div><p class="kicker"><a href="../#tracks">Role tracks</a> / 03 · Cybersecurity, ISSO &amp; DFIR</p><h1>Security controls that survive contact with the system.</h1><p class="lede">I have administered the endpoints, images, networks, and servers that security controls apply to. I bring that implementation experience to RMF authorization support, vulnerability remediation, authorized assessment, and incident triage—and I build custom tooling when the workflow needs it.</p><div class="actions"><a class="button" href="#work">See security evidence</a><a class="button secondary" href="../#contact">Discuss security work</a></div><ul class="credentials"><li>Active TS/SCI</li><li>Security+ through 2030</li><li>DoD 8140 aligned</li></ul></div>
+      <aside class="proof-panel" aria-label="Security outcomes"><p class="kicker">Security record</p><dl><div><dt>200+</dt><dd>regulated endpoints in a formally designated ISSO scope</dd></div><div><dt>59 → 0</dt><dd>high/critical findings after container-image hardening</dd></div><div><dt>200TB</dt><dd>ZFS-backed cyber-range storage architecture</dd></div></dl></aside>
+    </div></section>
+
+    <section class="section"><div class="wrap">
+      <div class="section-head"><div><p class="kicker">What I’ve done</p><h2>Controls, assessment, and evidence.</h2></div><p class="lede">The security work behind the public tools and labs.</p></div>
+      <div class="fact-grid">
+        <article class="fact"><h3>Supported authorization</h3><p>Maintained SSPs, implemented NIST SP 800-53 controls, tracked POA&amp;Ms, and supported continuous monitoring and ATOs for 200+ systems.</p></article>
+        <article class="fact"><h3>Hardened the fleet</h3><p>Built STIG-hardened RHEL images, enforced Windows Group Policy and firewalls, and automated compliance and patching across 900+ endpoints.</p></article>
+        <article class="fact"><h3>Assessed authorized targets</h3><p>Conducted penetration testing and vulnerability assessments, built custom assessment tools, and delivered risk-ranked remediation guidance.</p></article>
+        <article class="fact"><h3>Investigated hosts and networks</h3><p>Used forensic, memory, malware-triage, and packet-analysis tools in authorized assessments, coursework, and labs.</p></article>
       </div>
-      <aside class="snapshot role-snapshot" aria-label="Security experience"><p class="metric">200+</p><p>systems in my designated Information Systems Security Officer scope.</p></aside>
     </div></section>
 
-    <section class="role-content" aria-labelledby="done-title"><div class="wrap">
-      <div class="section-head"><p class="eyebrow">What I’ve done</p><h2 id="done-title">Authorization support, hardening, and assessment</h2><p class="lede">The security work behind the tools: controls implemented, findings tracked, and evidence system owners can use.</p></div>
-      <ul class="fit-list">
-        <li><h3>Supported RMF and ATO work</h3><p>Served as designated ISSO for a 200+ system scope: security plans, NIST SP 800-53 control implementation, POA&amp;Ms, continuous monitoring, and authorization support.</p></li>
-        <li><h3>Managed vulnerabilities</h3><p>Reviewed Nessus and ACAS findings, prioritized remediation with system owners, and tracked fixes. Supported monitoring with Wazuh and CrowdSec.</p></li>
-        <li><h3>Hardened operating systems</h3><p>Built a DISA STIG-hardened RHEL image and applied Group Policy and firewall controls to Windows deployments across a 900+ device fleet.</p></li>
-        <li><h3>Assessed and investigated</h3><p>Conducted authorized penetration testing and vulnerability assessments, documented findings and remediation guidance, and practiced host and network forensics.</p></li>
-      </ul>
-    </div></section>
-
-    <section class="role-content" aria-labelledby="tools-title"><div class="wrap">
-      <div class="section-head"><p class="eyebrow">Custom tools · Authorized use only</p><h2 id="tools-title">Tools I built for the work</h2><p class="lede">These are assessment utilities, not turnkey exploits. Credential testing and vulnerability scripts can disrupt services; use them only on systems you own or have explicit permission to test.</p></div>
-      <div class="sample-grid">
-        <article class="sample-card lead-sample" id="security-tools">
-          <div><p class="eyebrow">Authorized penetration testing · Python</p><h3>Apache Tomcat Breaker</h3><p class="stack">Python · Nmap · Hydra · Tomcat Manager</p></div>
-          <div><p>I built a command-line tool that coordinates Nmap discovery with Hydra credential testing against Tomcat Manager. I used it during authorized penetration tests to recover credentials and document access paths. Client and target details are omitted, and the repository includes safety notes.</p>
-          <a class="sample-link" href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/Apache_Breaker">Review the source and safety notes ↗</a></div>
+    <section class="section alt" id="work"><div class="wrap">
+      <div class="section-head"><div><p class="kicker">Selected security work</p><h2>Governance with technical depth.</h2></div><p class="lede">Public artifacts omit internal evidence, system details, client data, and live configurations.</p></div>
+      <div class="work-grid">
+        <article class="project-card feature" id="rmf">
+          <div><p class="kicker">Operational · Federal security</p><h3>ISSO scope and continuous monitoring</h3><p class="stack">NIST SP 800-53 · DoD RMF · SSP · POA&amp;M · ACAS</p><span class="status">Workplace experience</span></div>
+          <div><p class="summary">Served as formally designated ISSO for 200+ regulated endpoints, including Maintenance Support Devices. Authored System Security Plans, tracked Plans of Action and Milestones, implemented controls, reviewed vulnerability findings, and supported continuous Authorizations to Operate.</p><p>Coordinated remediation with system owners and translated technical findings into prioritized action. I supported authorization decisions; the Authorizing Official grants the ATO.</p></div>
         </article>
-        <article class="sample-card" id="grizzly-scanner">
-          <p class="eyebrow">Assessment and reporting · Python</p><h3>Grizzly Security Scan</h3>
-          <p>A Python and Nmap utility that identifies exposed services, flags potential risks, and writes a text report for the system owner. Some vulnerability scripts are intrusive, so scope and authorization come first.</p>
-          <a class="sample-link" href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/GrizzlyScanner">Inspect the scanner ↗</a>
+        <article class="project-card feature" id="security-tools">
+          <div><p class="kicker">Custom tooling · Authorized assessment</p><h3>Apache Tomcat Breaker</h3><p class="stack">Python · Nmap · Hydra · Tomcat Manager</p><span class="status">Authorized use only</span></div>
+          <div><p class="summary">Built a security-assessment utility that coordinates Nmap discovery, administrative-interface checks, and credential evaluation against Tomcat Manager. Used during authorized penetration tests to identify exposures and document access paths.</p><p>Client and target details are omitted. Credential testing can disrupt services and must be limited to owned or explicitly authorized systems.</p><div class="project-links"><a href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/Apache_Breaker">Source and safety notes ↗</a></div></div>
         </article>
-        <article class="sample-card" id="hardening">
-          <p class="eyebrow">Defensive engineering · Container supply chain</p><h3>Hardening an operator console</h3>
-          <p>I reduced high-severity image findings from 59 to zero high or critical, generated an SBOM, and verified the console in a restricted Pod Security namespace with 29 passing tests.</p>
-          <a class="sample-link" href="../platform/#superlab">Read the hardening evidence →</a>
+        <article class="project-card" id="grizzly-scanner">
+          <p class="kicker">Custom tooling · Python</p><h3>Grizzly Security Scan</h3><p class="summary">Built a Python CLI and Tkinter application around Nmap for service enumeration, vulnerability-category checks, risk ratings, and timestamped reports for system owners.</p><p class="note">Some scripts are intrusive; authorization and agreed scope are required.</p><div class="project-links"><a href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/GrizzlyScanner">Scanner source ↗</a></div>
         </article>
-        <article class="sample-card" id="triage">
-          <p class="eyebrow">Public guide · Defensive operations</p><h3>First-hour incident triage</h3>
-          <p>A practical guide for recording observations, preserving evidence, and coordinating containment and escalation. It is a training and handoff aid, not an actual incident record.</p>
-          <a class="sample-link" href="../../incident.html">Read the incident guide →</a>
+        <article class="project-card" id="hardening">
+          <p class="kicker">Lab · Supply-chain defense</p><h3>Container hardening with evidence</h3><p class="summary">Reduced operator-console image findings from 59 high to zero high or critical, generated a CycloneDX SBOM, passed 29 tests, and deployed non-root with read-only rootfs, dropped capabilities, and deny-egress policy.</p><div class="project-links"><a href="https://github.com/cec406/Projects/blob/main/superlab/docs/supply-chain.md">Scan and deployment evidence ↗</a></div>
         </article>
-        <article class="sample-card" id="forensics">
-          <p class="eyebrow">Investigation · Coursework and labs</p><h3>Host and network forensics</h3>
-          <p>Hands-on with Autopsy, Volatility, Velociraptor, Sysinternals, and Process Monitor, plus coursework and lab experience with EnCase and FTK. I document findings with their limits.</p>
-          <a class="sample-link" href="../../lab.html#security">See the forensics notes →</a>
+        <article class="project-card" id="cyber-range">
+          <p class="kicker">Lab architecture · Cyber operations</p><h3>Recoverable training infrastructure</h3><p class="summary">Architected a 200TB ZFS-on-Linux storage fabric on Proxmox VE for cyber-range workloads, with private Cloudflare Zero Trust access and automated PXE re-imaging designed to reset training environments within 15 minutes.</p><p class="stack">Proxmox · ZFS · PXE · Cloudflare Zero Trust</p>
         </article>
-        <article class="sample-card" id="range">
-          <p class="eyebrow">Training · Browser simulations</p><h3>Grizzly Range</h3>
-          <p>Five training apps with 12 graded work orders covering command-line basics, Git, security awareness, and incident investigation. The scenarios are fictional and browser-local.</p>
-          <a class="sample-link" href="../../range/">Open the Range →</a>
+        <article class="project-card" id="forensics">
+          <p class="kicker">DFIR · Authorized work and labs</p><h3>Host, memory, malware, and network triage</h3><p class="summary">Used EnCase, FTK, Autopsy, Volatility, Velociraptor, Ghidra, Binwalk, Sysinternals, Wireshark, and tcpdump to examine artifacts, persistence, suspicious binaries, and anomalous traffic.</p><p class="note">Training and assessment work; no public claim of a specific live breach investigation.</p><div class="project-links"><a href="../../lab.html#security">Forensics notes →</a></div>
         </article>
-        <article class="sample-card" id="access">
-          <p class="eyebrow">Workplace deployment · Zero-trust access</p><h3>Private access and monitoring</h3>
-          <p>Tailscale with MagicDNS and a separate MFA-protected Cloudflare Tunnel provided private paths to on-site services. Wazuh, CrowdSec, Nessus, and Trivy supplied monitoring and scan coverage.</p>
-          <a class="sample-link" href="../fde/#infrastructure">Review the public architecture →</a>
+        <article class="project-card" id="triage">
+          <p class="kicker">Guide · Defensive operations</p><h3>First-hour incident triage</h3><p class="summary">Authored a printable guide for observation, evidence preservation, containment coordination, and escalation. It is a handoff and training aid, not a record of an actual incident.</p><div class="project-links"><a href="../../incident.html">Read the incident guide →</a></div>
+        </article>
+        <article class="project-card" id="range">
+          <p class="kicker">Training · Browser simulations</p><h3>Grizzly Range and CODEWATCH</h3><p class="summary">Built browser-based defensive training covering maintenance, Git/CI, security awareness, incident investigation, malware triage, and chain of custody. Scenarios are fictional and browser-local.</p><div class="project-links"><a href="../../range/">Open Grizzly Range →</a><a href="../../cybercrime/">Open CODEWATCH →</a></div>
+        </article>
+        <article class="project-card" id="access">
+          <p class="kicker">Operational · Access and monitoring</p><h3>Private paths and defense in depth</h3><p class="summary">Implemented Tailscale/MagicDNS and a separate MFA-protected Cloudflare Tunnel for private access. Wazuh, CrowdSec, Nessus, and Trivy supported monitoring and vulnerability workflows.</p><div class="project-links"><a href="../fde/#infrastructure">Public field architecture →</a></div>
         </article>
       </div>
     </div></section>
 
-    <section class="role-content" aria-labelledby="toolbox-title"><div class="wrap split-section">
-      <div>
-        <p class="eyebrow">Working set</p>
-        <h2 id="toolbox-title">Security toolkit</h2>
-        <p>Governance and hardening, plus the assessment and monitoring tools behind the findings.</p>
-        <ul class="toolbox" aria-label="Security technologies"><li>NIST SP 800-53</li><li>DoD RMF</li><li>ATO support</li><li>SSP / POA&amp;M</li><li>DISA STIG</li><li>Group Policy</li><li>Tenable Nessus / ACAS</li><li>Wazuh</li><li>CrowdSec</li><li>Trivy</li><li>CycloneDX SBOM</li><li>Wireshark</li><li>Autopsy</li><li>Volatility</li><li>Velociraptor</li><li>Nmap</li><li>Hydra</li><li>Hashcat</li></ul>
+    <section class="section"><div class="wrap">
+      <div class="section-head"><div><p class="kicker">Assessment depth</p><h2>Technical security beyond compliance.</h2></div></div>
+      <div class="capability-grid">
+        <article class="capability"><h3>Credential and authentication analysis</h3><p>Authorized credential evaluation and offline analysis with protocol-assessment tools and Hashcat; benchmarked GPU-accelerated recovery at 2,100+ MH/s on AMD hardware to model defense-in-depth requirements.</p></article>
+        <article class="capability"><h3>Endpoint and network defense</h3><p>Trellix ePO/HBSS, Wazuh SIEM, CrowdSec, default-deny ACLs, host firewalls, CAC/PKI authentication, and network segmentation across isolated environments.</p></article>
+        <article class="capability"><h3>Reporting and leadership communication</h3><p>Translated CVEs, attack paths, and control gaps into risk-ranked remediation matrices and practical execution guidance for leaders, system owners, and technicians.</p></article>
+        <article class="capability"><h3>Defensive utilities</h3><p>Built an offline password-strength checker and browser-based file inspection, hash-format, and keyspace-estimation tools for training and analysis.</p><div class="project-links"><a href="https://github.com/cec406/Cyber/tree/main/GrizzlySE/SecurityTools/password_checker">Password checker ↗</a><a href="../../lab.html#tool">Lab tools →</a></div></article>
       </div>
-      <div>
-        <p class="eyebrow">Scope</p>
-        <h2>What is public, and what isn’t</h2>
-        <p class="scope-note">Workplace security records, system names, configurations, and client details are omitted. The RMF and hardening examples describe the kind of work I did, not a released authorization package.</p>
-        <p class="scope-note">Independent tools and labs use synthetic targets or authorized systems. A successful test or scan is a point-in-time observation, not a guarantee that a system is secure.</p>
-        <p>For the public operations context behind that access design, see the <a href="../fde/#infrastructure">field architecture write-up</a>.</p>
-      </div>
+      <div class="scope-box"><strong>Scope:</strong> Assessment tools are for owned or explicitly authorized systems. Public examples use synthetic targets and sanitized records. A scan or test is a point-in-time observation, not a guarantee that a system is secure.</div>
+    </div></section>
+
+    <section class="section alt"><div class="wrap">
+      <div class="section-head"><div><p class="kicker">Technical stack</p><h2>Security and investigation toolkit.</h2></div></div>
+      <ul class="chip-list"><li>NIST SP 800-53</li><li>DoD RMF</li><li>ATO / Continuous Monitoring</li><li>SSP / POA&amp;M</li><li>DISA STIG</li><li>Group Policy</li><li>Nessus / ACAS</li><li>Trellix ePO / HBSS</li><li>Wazuh</li><li>CrowdSec</li><li>Trivy / SBOM</li><li>Nmap</li><li>Hydra</li><li>Hashcat</li><li>Wireshark / tcpdump</li><li>EnCase / FTK</li><li>Autopsy</li><li>Volatility</li><li>Velociraptor</li><li>Ghidra / Binwalk</li></ul>
     </div></section>
   </main>
-  <footer class="site-footer"><div class="wrap foot"><p>Caleb Clark · Cybersecurity &amp; ISSO</p><nav aria-label="Footer navigation"><a href="../../projects/">Full project catalog</a><a href="../#contact">Contact Caleb</a></nav></div></footer>
+  <footer class="site-footer"><div class="wrap"><p>Caleb Clark · Cybersecurity, ISSO &amp; DFIR</p><nav><a href="../fde/">Field track</a><a href="../platform/">Platform track</a><a href="../#contact">Contact</a></nav></div></footer>
 </body>
 </html>
