@@ -31,9 +31,10 @@
       <div class="section-head"><p class="eyebrow">Selected work</p><h2 id="samples-title">Provision, ship, recover</h2></div>
       <div class="sample-grid">
         <article class="sample-card lead-sample" id="proxmox-terraform">
-          <div><p class="eyebrow">Homelab deployment · Public reconstruction</p><h3>Proxmox VM fleet with Terraform</h3><p class="stack">Terraform · Proxmox VE API · VS Code · Gitea</p></div>
-          <div><p>I provisioned dozens of homelab VMs from the VS Code terminal through the Proxmox API and versioned the code in self-hosted Gitea. The public reconstruction plans 24 VMs and passed eight mock tests. It includes real provisioning code and a one-guest runbook, but the reconstruction did not create live VMs.</p>
-          <a class="sample-link" href="https://github.com/cec406/Projects/tree/main/proxmox-terraform-lab">Inspect Terraform and the runbook ↗</a></div>
+          <div><p class="eyebrow">Homelab deployment · Infrastructure as code</p><h3>Automating a Proxmox VM fleet</h3><p class="stack">Terraform · Proxmox VE API · VS Code · Gitea</p></div>
+          <div><p>I wanted the VM setup defined in code instead of recreated by hand in the Proxmox console. I wrote the Terraform configuration in VS Code and ran it from the integrated terminal. Terraform called the Proxmox VE API and successfully provisioned dozens of VMs on my server. I kept the infrastructure code in self-hosted Gitea so the configuration had a version history separate from the host.</p>
+          <p class="note">The original lab is no longer running. The linked code recreates the workflow; it isn’t the original repository or deployment record.</p>
+          <a class="sample-link" href="https://github.com/cec406/Projects/tree/main/proxmox-terraform-lab">View the Terraform example and runbook ↗</a></div>
         </article>
         <article class="sample-card" id="superlab">
           <p class="eyebrow">Private lab · Incident recovery</p><h3>Recovering a stalled K3s cluster</h3>
